@@ -16,8 +16,13 @@ Existem 3 categorias de framework são eles <b>caixa branca</b>, <b>caixa preta<
 
 * Caixa cinza : São hibridos que permitem a utilização atraves de hosts sports, através da herança de classes e também por composição.
 
+## 2.1 Justificativa
 
-## 3. Tecnologias utilizadas para a implmentação do framework
+O tipo de framework definido pela equipe é ...
+
+## 3. Tecnologias de apoio utilizadas para a implementação do framework
+
+
 Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
 
 
@@ -26,8 +31,15 @@ Para a implementação do pan-pan framework serão utilizadas as seguintes tecno
 * <b>Python-Django</b> : framework feito em python para desenvolvimento web, construído em cima do do model model-view-template
 
 
-## 4. Groups
+## 4. Funcionalidades
+
+O pan-pan-framework, desponibilizará para seus usuário as seguintes Funcionalidades ... 
+
+## 4.1. Groups
 
 (eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
 
-## 5. Groups-things
+## 4.2. Groups-things
+
+
+## 5. Referências
