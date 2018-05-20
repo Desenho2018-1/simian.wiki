@@ -20,7 +20,7 @@ Existem 3 categorias de framework são eles <b>caixa branca</b>, <b>caixa preta<
 
 O tipo de framework definido pela equipe é ...
 
-## 3. Tecnologias de apoio utilizadas para a implementação do framework
+## 3. Tecnológias de apoio utilizadas para a implementação do framework
 
 
 Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
@@ -37,9 +37,19 @@ O pan-pan-framework, desponibilizará para seus usuário as seguintes Funcionali
 
 ## 4.1. Groups
 
+Groups são organizações onde o usuário do framework pode agrupar diferentes tipos de objetos de acordo com sua necessidade.
+
+Dentro destes groups é possivel fazer manter estes objetos instancias que compõe o group. Os objetos que pertencem ao group recebem o nome de group-things.
+
 (eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
 
 ## 4.2. Groups-things
 
+groups-things são objetos individuais que compõe os groups. Eles podem ser criados segundo as necessidades de quem utiliza o pan-pan-framework, disponibilizando de todas as funcionalidade necessarias para mante-los.
+
+Cada groups-things podem ser criados independentes entre si, cada um com sua sua propria caracteristica,
+podendo conter atributos e campos de formulario diferentes para cada uma de suas instancias 
+
+(eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
 
 ## 5. Referências

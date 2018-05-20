@@ -11,7 +11,7 @@ Frozen Spots definem a arquitetura básica do framework, são aspectos dos quais
 
 O framework pan-pan irá oferecer aos seus usuários em cada uma de suas instancias os seguintes frozen-spots:
 
-| Frozen-Spot | Descrição  |   
+| Frozen-Spot | Descrição|   
 |---|---|
 | Groups | Repositório com um conjunto de Groups-things|
 |Groups-things|Objetos customizáveis para a criação de acordo com o desejo do usuário |
