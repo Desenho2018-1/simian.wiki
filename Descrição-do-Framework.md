@@ -1,10 +1,11 @@
 |  Autor | Data  |   
 |---|---|
 | Josué Nascimento | 20/05 |
+| Álax Alves | 20/05 |
 
 ## 1. Pan-Pan Framework
 
-Pan-pan framework é um framework pensado para facilitar a implementação de agrupamentos de "coisas"(não faço ideia de como descrever isso aqui).
+Pan-pan-framework é um framework pensado para facilitar a implementação de agrupamentos de "coisas"(não faço ideia de como descrever isso aqui).
 
 ## 2. Tipo do framework
 
@@ -22,14 +23,11 @@ O tipo de framework definido pela equipe é ...
 
 ## 3. Tecnológias de apoio utilizadas para a implementação do framework
 
-
 Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
-
 
 * <b>Reactjs</b> : Uma biblioteca escrita em javascript, baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
-* <b>Python-Django</b> : framework feito em python para desenvolvimento web, construído em cima do do model model-view-template
-
+* <b>Python-Django</b> : Framework feito em python para desenvolvimento web, construído em cima da arquitetura model-view-template
 
 ## 4. Funcionalidades
 
@@ -39,15 +37,15 @@ O pan-pan-framework, desponibilizará para seus usuário as seguintes Funcionali
 
 Groups são organizações onde o usuário do framework pode agrupar diferentes tipos de objetos de acordo com sua necessidade.
 
-Dentro destes groups é possivel fazer manter estes objetos instancias que compõe o group. Os objetos que pertencem ao group recebem o nome de group-things.
+Dentro destes groups é possível fazer manter estes objetos instancias que compõe o group. Os objetos que pertencem ao group recebem o nome de group-things.
 
 (eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
 
 ## 4.2. Groups-things
 
-groups-things são objetos individuais que compõe os groups. Eles podem ser criados segundo as necessidades de quem utiliza o pan-pan-framework, disponibilizando de todas as funcionalidade necessarias para mante-los.
+Os groups-things são objetos individuais que compõe os groups. Eles podem ser criados segundo as necessidades de quem utiliza o pan-pan-framework, disponibilizando de todas as funcionalidade necessárias para mante-los.
 
-Cada groups-things podem ser criados independentes entre si, cada um com sua sua propria caracteristica,
+Cada groups-things podem ser criados independentes entre si, cada um com sua sua própria característica,
 podendo conter atributos e campos de formulario diferentes para cada uma de suas instancias 
 
 (eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
