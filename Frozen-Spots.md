@@ -18,6 +18,7 @@ O framework pan-pan irá oferecer aos seus usuários em cada uma de suas instanc
 
 
 ## 3. Diagramação dos Frozen-Spots
- 
 
-## Referências 
+O diagrama pode ser visualizado aqui(Fazer e colocar link do diagrama aqui ).
+
+## Referências
