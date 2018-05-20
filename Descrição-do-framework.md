@@ -10,11 +10,11 @@ Pan-pan framework é um framework pensado para facilitar a implementação de ag
 
 Existem 3 categorias de framework são eles <b>caixa branca</b>, <b>caixa preta</b> e <b>caixa cinza</b>
 
-* Caixa Branca : Sua reutilização é proveniente dos pontos pontos flexiveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são intanciados atraves do uso de herança através da implementação de Templates Methods(Gamma,1995), metodos abstratos que são implementados na subclasse, ou metodos com um determinado comportamento pre-definido que pode ser alterado na subclasse
+* <b>Caixa Branca:</b> Sua reutilização é proveniente dos pontos pontos flexiveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são intanciados atraves do uso de herança através da implementação de Templates Methods(Gamma,1995), metodos abstratos que são implementados na subclasse, ou metodos com um determinado comportamento pre-definido que pode ser alterado na subclasse
 
-* Caixa Preta: Tem sua reutilização proveniente de composições, fazendo uso dos pontos mais engessados, também pode ser entendi como framework orientado a frozen spots. A implmentação de frameworks caixa preta são feitos geralmente em cima do padrão strategy.
+* <b>Caixa Preta:</b> Tem sua reutilização proveniente de composições, fazendo uso dos pontos mais engessados, também pode ser entendi como framework orientado a frozen spots. A implmentação de frameworks caixa preta são feitos geralmente em cima do padrão strategy.
 
-* Caixa cinza : São hibridos que permitem a utilização atraves de hosts sports, através da herança de classes e também por composição.
+* <b>Caixa cinza:</b> São hibridos que permitem a utilização atraves de hosts sports, através da herança de classes e também por composição.
 
 ## 2.1 Justificativa
 
@@ -33,7 +33,7 @@ Para a implementação do pan-pan framework serão utilizadas as seguintes tecno
 
 ## 4. Funcionalidades
 
-O pan-pan-framework, desponibilizará para seus usuário as seguintes Funcionalidades ... 
+O pan-pan-framework, desponibilizará para seus usuário as seguintes Funcionalidades ...
 
 ## 4.1. Groups
 
