@@ -2,16 +2,19 @@
 |---|---|
 | Josué Nascimento | 20/05 |
 | Álax Alves | 20/05 |
+| Roger Lenke | 20/05 |
 
 ## 1. Pan-Pan Framework
 
-Pan-pan-framework é um framework pensado para facilitar a implementação de agrupamentos de "coisas"(não faço ideia de como descrever isso aqui).
+Pan-pan-framework é um framework pensado para facilitar a implementação de sites que visem facilitar o controle e o gerenciamento de organizações no geral.
 
-## 2. Tipo do framework
+## 2. Características do Framework
 
-Existem 3 categorias de framework são eles <b>caixa branca</b>, <b>caixa preta</b> e <b>caixa cinza</b>
+### 2.1 Tipo do Framework
 
-* <b>Caixa Branca:</b> Sua reutilização é proveniente dos pontos pontos flexiveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são intanciados atraves do uso de herança através da implementação de Templates Methods(Gamma,1995), metodos abstratos que são implementados na subclasse, ou metodos com um determinado comportamento pre-definido que pode ser alterado na subclasse
+Frameworks podem ser agrupados em relação a como sua reutilização é feita. Existem três categorias principais: <b>caixa branca</b>, <b>caixa preta</b> e <b>caixa cinza</b>
+
+* <b>Caixa Branca:</b> Sua reutilização é proveniente dos pontos pontos flexíveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são instanciados através do uso de herança, usando o padrão de projeto <i>Template Method</i>(Gamma, 1995), métodos abstratos que são implementados na subclasse, ou métodos com um comportamento pré-definido, mas que que pode ser alterado na subclasse.
 
 * <b>Caixa Preta:</b> Tem sua reutilização proveniente de composições, fazendo uso dos pontos mais engessados, também pode ser entendi como framework orientado a frozen spots. A implmentação de frameworks caixa preta são feitos geralmente em cima do padrão strategy.
 
