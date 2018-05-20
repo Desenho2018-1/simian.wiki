@@ -5,8 +5,8 @@ Pan-pan framework é um framework pensado para facilitar a implementação de ag
 ## 2. Tecnologias utilizadas
 Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
 
-* Reactjs
-React : Uma biblioteca escrita em javascript, baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+
+*<b>Reactjs</b> : Uma biblioteca escrita em javascript, baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
 * Python-Django : framework feito em python para desenvolvimento web, construído em cima do do model model-view-template
 
