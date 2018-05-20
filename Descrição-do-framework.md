@@ -2,8 +2,17 @@
 
 Pan-pan framework é um framework pensado para facilitar a implementação de agrupamentos de "coisas".
 
-## 2. Groups
+## 2. Tecnologias utilizadas
+Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
 
-No pan-pan framework groups são organizações de objetos com determinadas características especificas.(eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
+* Reactjs
+React : Uma biblioteca escrita em javascript, baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
 
-## 3. Groups-things
+* Python-Django : framework feito em python para desenvolvimento web, construído em cima do do model model-view-template
+
+
+## 3. Groups
+
+(eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
+
+## 4. Groups-things
