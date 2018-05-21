@@ -32,8 +32,9 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 
 | Frozen-Spot | Descrição|   
 |---|---|
-| Groups | Repositório com um conjunto de Groups-things|
-|Groups-things|Objetos customizáveis para a criação de acordo com o desejo do usuário |
+| VerificationToken | Este é o token de verificação para a conta de usuário. É fixo, o usuário não utiliza. |
+| Notification | Esta é a classe de notificação utilizada para avisar usuários das atividades no grupo. |
+| Event | Esta é a classe utilizada para criar e marcar eventos do grupo. Classe fixa |
 
 ### 2.3 Diagrama
 
