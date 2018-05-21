@@ -20,7 +20,7 @@ Frameworks podem ser agrupados em relação a como sua reutilização é feita. 
 
 * <b>Caixa cinza:</b> Os frameworks caixa cinza são frameworks que combinam a decomposição e a facilidade de uso dos frameworks caixa preta com a extensibilidade dos frameworks caixa branca.
 
-O **Pan-Pan Framework** será desenvolvido como um **framework caixa branca**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, como o framework procura ser extremamente genérico, podendo ser utilizado em qualquer contexto que envolva o gerenciamento de grupos, a extensibilidade é um fator que não pode ser ignorado.
+O **Pan-Pan Framework** será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, como o framework procura ser extremamente genérico, podendo ser utilizado em qualquer contexto que envolva o gerenciamento de grupos, a extensibilidade é um fator que não pode ser ignorado. Apesar disso, o framework terá pontos fixos para o uso do desenvolvedor, como a notificação e os eventos.
 
 ### 2.2 Tecnologias de apoio utilizadas para a implementação do framework
 
