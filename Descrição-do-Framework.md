@@ -36,9 +36,9 @@ Para a implementação do pan-pan framework serão utilizadas as seguintes tecno
 
 Os grupos são a estrutura fundamental do framework, representando a organização a ser gerenciada. Os usuários podem **criar grupos personalizados**, além de ser possível **adicionar** e **remover** usuários dentro destes grupos. 
 
-#### 2.3.2 Groups-things
+#### 2.3.2 Objetos Gerenciáveis
 
-Os groups-things são objetos específicos individuais que compõem os grupos. Estes objetos são o que o grupo procura gerenciar. Além disso, são personalizados e específicos para cada grupo, de maneira que o framework fornece uma estrutura pronta para a sua **criação**, **edição** e **exclusão**.
+Os objetos gerenciáveis são objetos específicos individuais que compõem os grupos. Estes objetos são o que o grupo procura gerenciar. Além disso, são personalizados e específicos para cada grupo, de maneira que o framework fornece uma estrutura pronta para a sua **criação**, **edição** e **exclusão**.
 
 ## 2.3.3 Eventos e Notificações
 
