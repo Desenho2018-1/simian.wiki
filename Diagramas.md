@@ -19,7 +19,10 @@ O hot_spots podem ser identificados no diagrama pelas classes verdes.
 
 | Hot Spot | Descrição|   
 |---|---|
-|   |   |
+| Group  | A estrutura básica do framework. Ao extender essa classe, o usuário pode criar a estrutura de grupo que seja compatível com o domínio do problema. |
+| User | O framework oferece uma estrutura básica de usuário, que pode ser extendida pelo desenvolvedor para personalização. A extensão é necessária porque o framework oferece uma estrutura básica de notificação para seus usuários.|
+| ManageableObject | Esta é classe utilizada para criar a estrutura dos possíveis objetos gerenciáveis que sejam compatíveis com o domínio. |
+| ManageableObjectComposite | Esta classe pode ser utilizada para criar composições dos objetos gerenciáveis, de modo que um único objeto seja composto de vários, porém tratados da mesma maneira. |
 
 ### 2.2 _Frozen Spots_ 
 
