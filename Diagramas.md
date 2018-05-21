@@ -36,3 +36,5 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Groups-things|Objetos customizáveis para a criação de acordo com o desejo do usuário |
 
 ### 2.3 Diagrama
+
+[[FrameworkClassDiagram.png]]
