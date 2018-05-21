@@ -22,7 +22,7 @@ Frameworks podem ser agrupados em relação a como sua reutilização é feita. 
 
 O **Pan-Pan Framework** será desenvolvido como um **framework caixa branca**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, como o framework procura ser extremamente genérico, podendo ser utilizado em qualquer contexto que envolva o gerenciamento de grupos, a extensibilidade é um fator que não pode ser ignorado.
 
-## 3. Tecnologias de apoio utilizadas para a implementação do framework
+### 2.2 Tecnologias de apoio utilizadas para a implementação do framework
 
 Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
 
@@ -30,17 +30,17 @@ Para a implementação do pan-pan framework serão utilizadas as seguintes tecno
 
 * <b>Python-Django</b> : Framework feito em python para desenvolvimento web, construído em cima da arquitetura model-view-template
 
-## 4. Funcionalidades
+### 2.3 Funcionalidades
 
-## 4.1. Criação de Grupos
+#### 2.3.1 Criação de Grupos
 
 Os grupos são a estrutura fundamental do framework, representando a organização a ser gerenciada. Os usuários podem **criar grupos personalizados**, além de ser possível **adicionar** e **remover** usuários dentro destes grupos. 
 
-## 4.2. Groups-things
+#### 2.3.2 Groups-things
 
 Os groups-things são objetos específicos individuais que compõem os grupos. Estes objetos são o que o grupo procura gerenciar. Além disso, são personalizados e específicos para cada grupo, de maneira que o framework fornece uma estrutura pronta para a sua **criação**, **edição** e **exclusão**.
 
-## 4.3 Eventos e Notificações
+## 2.3.3 Eventos e Notificações
 
 O framework também oferece uma maneira de criar e marcar eventos dentro de um grupo, de maneira que todos os usuários pertencentes a ele sejam notificados de quando um evento irá acontecer.
 
