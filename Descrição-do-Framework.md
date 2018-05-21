@@ -12,19 +12,17 @@ Pan-pan-framework é um framework pensado para facilitar a implementação de si
 
 ### 2.1 Tipo do Framework
 
-Frameworks podem ser agrupados em relação a como sua reutilização é feita. Existem três categorias principais: <b>caixa branca</b>, <b>caixa preta</b> e <b>caixa cinza</b>
+Frameworks podem ser agrupados em relação a como sua reutilização é feita. Existem três categorias principais: <b>caixa branca</b>, <b>caixa preta</b> e <b>caixa cinza</b>.
 
-* <b>Caixa Branca:</b> Sua reutilização é proveniente dos pontos pontos flexíveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são instanciados através do uso de herança, usando o padrão de projeto <i>Template Method</i>(Gamma, 1995), métodos abstratos que são implementados na subclasse, ou métodos com um comportamento pré-definido, mas que que pode ser alterado na subclasse.
+* <b>Caixa Branca:</b> Sua reutilização é proveniente dos pontos pontos flexíveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são instanciados através do uso de herança, usando o padrão de projeto <i>Template Method</i>(Gamma, 1995), métodos abstratos que são implementados na subclasse, ou métodos com um comportamento pré-definido, mas que que pode ser alterado na subclasse. Uma particularidade desse tipo de framework é que eles normalmente são distribuídos com o código fonte, já que o desenvolvedor que o utiliza precisa saber como funcionam as superclasses para extendê-las.
 
-* <b>Caixa Preta:</b> Tem sua reutilização proveniente de composições, fazendo uso dos pontos mais engessados, também pode ser entendi como framework orientado a frozen spots. A implmentação de frameworks caixa preta são feitos geralmente em cima do padrão strategy.
+* <b>Caixa Preta:</b> Tem a reutilização proveniente através de composições ao invés de heranças, de maneira que uma funcionalidade é implementada decompondo cada pedaço em diversos objetos e interfaces. Pelo fato de uma funcionalidade ser decomposta em várias classes, a produção de um framework caixa preta é mais complexa, e sua extensibilidade é limitada. Apesar disso, os frameworks caixa preta permitem uma facilidade maior ao desenvolvedor que os utiliza, pois é necessário pouco conhecimento de como o framework foi construído para utilizá-lo. A implmentação de frameworks caixa preta são feitos geralmente em cima do padrão <i>strategy</i>.
 
-* <b>Caixa cinza:</b> São hibridos que permitem a utilização atraves de hosts sports, através da herança de classes e também por composição.
+* <b>Caixa cinza:</b> Os frameworks caixa cinza são frameworks que combinam a decomposição e a facilidade de uso dos frameworks caixa preta com a extensibilidade dos frameworks caixa branca.
 
-## 2.1 Justificativa
+O **Pan-Pan Framework** será desenvolvido como um **framework caixa branca**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, como o framework procura ser extremamente genérico, podendo ser utilizado em qualquer contexto que envolva o gerenciamento de grupos, a extensibilidade é um fator que não pode ser ignorado.
 
-O tipo de framework definido pela equipe é ...
-
-## 3. Tecnológias de apoio utilizadas para a implementação do framework
+## 3. Tecnologias de apoio utilizadas para a implementação do framework
 
 Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
 
