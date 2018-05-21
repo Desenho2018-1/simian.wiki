@@ -32,23 +32,16 @@ Para a implementação do pan-pan framework serão utilizadas as seguintes tecno
 
 ## 4. Funcionalidades
 
-O pan-pan-framework, desponibilizará para seus usuário as seguintes Funcionalidades ...
+## 4.1. Criação de Grupos
 
-## 4.1. Groups
-
-Groups são organizações onde o usuário do framework pode agrupar diferentes tipos de objetos de acordo com sua necessidade.
-
-Dentro destes groups é possível fazer manter estes objetos instancias que compõe o group. Os objetos que pertencem ao group recebem o nome de group-things.
-
-(eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
+Os grupos são a estrutura fundamental do framework, representando a organização a ser gerenciada. Os usuários podem **criar grupos personalizados**, além de ser possível **adicionar** e **remover** usuários dentro destes grupos. 
 
 ## 4.2. Groups-things
 
-Os groups-things são objetos individuais que compõe os groups. Eles podem ser criados segundo as necessidades de quem utiliza o pan-pan-framework, disponibilizando de todas as funcionalidade necessárias para mante-los.
+Os groups-things são objetos específicos individuais que compõem os grupos. Estes objetos são o que o grupo procura gerenciar. Além disso, são personalizados e específicos para cada grupo, de maneira que o framework fornece uma estrutura pronta para a sua **criação**, **edição** e **exclusão**.
 
-Cada groups-things podem ser criados independentes entre si, cada um com sua sua própria característica,
-podendo conter atributos e campos de formulario diferentes para cada uma de suas instancias 
+## 4.3 Eventos e Notificações
 
-(eu entendo o que o pablo escreveu no telegram, mas não sei muito bem como transcrever aqui )
+O framework também oferece uma maneira de criar e marcar eventos dentro de um grupo, de maneira que todos os usuários pertencentes a ele sejam notificados de quando um evento irá acontecer.
 
 ## 5. Referências
