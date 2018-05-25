@@ -21,7 +21,9 @@ Frameworks podem ser agrupados em relação a como sua reutilização é feita. 
 
 * <b>Caixa cinza:</b> Os frameworks caixa cinza são frameworks que combinam a decomposição e a facilidade de uso dos frameworks caixa preta com a extensibilidade dos frameworks caixa branca.
 
-O **Tatics Framework** será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Os componentes de um jogo, sejam suas músicas, efeitos sonoros, texto, cenas, tabuleiro, as ações dos jogadores, sprites são abstrações fundamentais, porém devem ser bastante flexíveis para a adequação ao contexto de cada desenvolvedor, o que também apoia a utilização de frameworks caixa branca, bem como frisa a necessidade de uma boa documentação para utilização da game engine. 
+O **Tatics Framework** será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Os componentes de um jogo, sejam texto, cenas, tabuleiro, as ações dos jogadores, sprites são abstrações fundamentais, porém devem ser bastante flexíveis para a adequação ao contexto de cada desenvolvedor, o que também apoia a utilização de frameworks caixa branca, bem como frisa a necessidade de uma boa documentação para utilização da game engine. 
+
+Ainda neste contexto, componentes como músicas, efeitos sonoros e animações, são parte de um jogo porém o desenvolvedor não precisa definir a lógico por trás do funcionamento destes, nem redefini-los, apenas utilizam por meio de composições. Sendo assim, assemelha-se a utilização de caixa preta. 
 
 
 ### 2.2 Tecnologia de apoio utilizada para a implementação do framework
@@ -36,7 +38,6 @@ Para a implementação do tatics framework será utilizada a seguinte tecnologia
 
 
 #### 2.3.2 Cenas
-
 
 
 #### 2.3.3 Músicas
