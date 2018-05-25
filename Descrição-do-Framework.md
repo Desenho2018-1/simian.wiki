@@ -3,10 +3,11 @@
 | Josué Nascimento | 20/05 |
 | Álax Alves | 20/05 |
 | Roger Lenke | 20/05 |
+| Fabíola Fleury | 25/05 |
 
-## 1. Pan-Pan Framework
+## 1. Tatics Framework
 
-Pan-pan-framework é um framework pensado para facilitar a implementação de sites que visem facilitar o controle e o gerenciamento de organizações no geral.
+tatics-framework é um framework pensado para fornecer uma game engine utilizando a biblioteca  [pygame](https://www.pygame.org/news), criada para aplicações multimídia.
 
 ## 2. Características do Framework
 
@@ -16,32 +17,34 @@ Frameworks podem ser agrupados em relação a como sua reutilização é feita. 
 
 * <b>Caixa Branca:</b> Sua reutilização é proveniente dos pontos pontos flexíveis, fazendo proveito do uso de herança e implementação de interfaces. Esse tipo de framework também pode ser entendido como um framework orientado a hot spots. Esse frameworks são instanciados através do uso de herança, usando o padrão de projeto <i>Template Method</i> (Gamma, 1995), métodos abstratos que são implementados na subclasse, ou métodos com um comportamento pré-definido, mas que que pode ser alterado na subclasse. Uma particularidade desse tipo de framework é que eles normalmente são distribuídos com o código fonte, já que o desenvolvedor que o utiliza precisa saber como funcionam as superclasses para extendê-las.
 
-* <b>Caixa Preta:</b> Tem a reutilização proveniente através de composições ao invés de heranças, de maneira que uma funcionalidade é implementada decompondo cada pedaço em diversos objetos e interfaces. Pelo fato de uma funcionalidade ser decomposta em várias classes, a produção de um framework caixa preta é mais complexa, e sua extensibilidade é limitada. Apesar disso, os frameworks caixa preta permitem uma facilidade maior ao desenvolvedor que os utiliza, pois é necessário pouco conhecimento de como o framework foi construído para utilizá-lo. A implmentação de frameworks caixa preta são feitos geralmente em cima do padrão <i>strategy</i>.
+* <b>Caixa Preta:</b> Tem a reutilização proveniente através de composições ao invés de heranças, de maneira que uma funcionalidade é implementada decompondo cada pedaço em diversos objetos e interfaces. Pelo fato de uma funcionalidade ser decomposta em várias classes, a produção de um framework caixa preta é mais complexa, e sua extensibilidade é limitada. Apesar disso, os frameworks caixa preta permitem uma facilidade maior ao desenvolvedor que os utiliza, pois é necessário pouco conhecimento de como o framework foi construído para utilizá-lo. A implementação de frameworks caixa preta são feitos geralmente em cima do padrão <i>strategy</i>.
 
 * <b>Caixa cinza:</b> Os frameworks caixa cinza são frameworks que combinam a decomposição e a facilidade de uso dos frameworks caixa preta com a extensibilidade dos frameworks caixa branca.
 
-O **Pan-Pan Framework** será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, como o framework procura ser extremamente genérico, podendo ser utilizado em qualquer contexto que envolva o gerenciamento de grupos, a extensibilidade é um fator que não pode ser ignorado. Apesar disso, o framework terá pontos fixos para o uso do desenvolvedor, como a notificação e os eventos.
+O **Tatics Framework** será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Os componentes de um jogo, sejam suas músicas, efeitos sonoros, texto, cenas, tabuleiro, as ações dos jogadores, sprites são abstrações fundamentais, porém devem ser bastante flexíveis para a adequação ao contexto de cada desenvolvedor, o que também apoia a utilização de frameworks caixa branca, bem como frisa a necessidade de uma boa documentação para utilização da game engine. 
 
-### 2.2 Tecnologias de apoio utilizadas para a implementação do framework
 
-Para a implementação do pan-pan framework serão utilizadas as seguintes tecnologias:
+### 2.2 Tecnologia de apoio utilizada para a implementação do framework
 
-* <b>Reactjs</b> : Uma biblioteca escrita em javascript, baseada em componentes, cujo o objetivo é permitir a construção de interfaces de usuário.
+Para a implementação do tatics framework será utilizada a seguinte tecnologia:
 
-* <b>Python-Django</b> : Framework feito em python para desenvolvimento web, construído em cima da arquitetura model-view-template
+* <b>pygame</b> : Uma biblioteca para python escrita sando como base a biblioteca, em linguagem C, Simple DirectMedia Layer (SDL) para construção de aplicações multimídia como arte digital, música e jogos.
 
 ### 2.3 Funcionalidades
 
-#### 2.3.1 Criação de Grupos
+#### 2.3.1 Sprites
 
-Os grupos são a estrutura fundamental do framework, representando a organização a ser gerenciada. Os usuários podem **criar grupos personalizados**, além de ser possível **adicionar** e **remover** usuários dentro destes grupos. 
 
-#### 2.3.2 Objetos Gerenciáveis
+#### 2.3.2 Cenas
 
-Os objetos gerenciáveis são objetos específicos individuais que compõem os grupos. Estes objetos são o que o grupo procura gerenciar. Além disso, são personalizados e específicos para cada grupo, de maneira que o framework fornece uma estrutura pronta para a sua **criação**, **edição** e **exclusão**.
 
-#### 2.3.3 Eventos e Notificações
 
-O framework também oferece uma maneira de criar e marcar eventos dentro de um grupo, de maneira que todos os usuários pertencentes a ele sejam notificados de quando um evento irá acontecer.
+#### 2.3.3 Músicas
+
+
+#### 2.3.4 Efeitos sonoros
+
+#### 2.3.5 Animações
+
 
 ## 5. Referências
