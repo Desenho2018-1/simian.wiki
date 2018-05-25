@@ -35,18 +35,28 @@ Para a implementação do tatics framework será utilizada a seguinte tecnologia
 
 ### 2.3 Funcionalidades
 
-#### 2.3.1 Sprites
+#### Configuração da engine
 
+O _simian_ deve permitir que o desenvolvedor configura alguns aspectos de seu jogo por meio de objetos ou um arquivo de configuração. Essas configurações podem ser relacionadas ao _framerate_ do jogo, tamanho da tela, entre outros aspectos.
+
+#### 2.3.1 Game Objects
+
+Um _game object_ é a estrutura fundamental utilizada no desenvolvimento de um jogo. Qualquer coisa que deve ser atualizada e/ou desenhada em um jogo é um gameobject.
+
+O _simian_ deve permitir ao desenvolvedor criar seus próprios game objects, sobrescrevendo métodos básicos que serão executados a cada frame pela engine. Além disso, deve ser possível adicionar múltiplos game objects em cenas.
+
+#### 2.3.1 Animações
+
+A _engine_ deve permitir o **gerenciamento** das animações do jogo por meio de _sprites_. Uma _sprite_ é um conjunto de imagens que é integrada para criar movimento. Esse gerenciamento deve acontecer possibilitando ao desenvolvedor definir a posição da animação, velocidade, se a animação se repete ou não, entre outros aspectos.
 
 #### 2.3.2 Cenas
 
+A estrutura de cenas em uma engine é a estrutura responsável por gerenciar as telas do jogo, mudanças entre fases, carregamento de objetos específicos a cada tela, entre outros. O _simian_ deve permitir ao desenvolvedor a **criar novas cenas**, **adicionar game objects em cada cena**, **mudar entre uma cena e outra**, etc.
 
 #### 2.3.3 Músicas
 
 
 #### 2.3.4 Efeitos sonoros
-
-#### 2.3.5 Animações
 
 
 [pygame]:https://www.pygame.org/news
