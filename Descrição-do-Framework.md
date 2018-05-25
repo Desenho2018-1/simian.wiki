@@ -4,6 +4,7 @@
 | Álax Alves | 20/05 |
 | Roger Lenke | 20/05 |
 | Fabíola Fleury | 25/05 |
+| Roger Lenke | 25/05 |
 
 ## 1. Tatics Framework
 
