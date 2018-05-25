@@ -6,7 +6,7 @@
 | Fabíola Fleury | 25/05 |
 | Roger Lenke | 25/05 |
 
-## 1. Tatics Framework
+## 1. SimianFramework
 
 O _Simian_ é um framework pensado para fornecer uma game engine utilizando a biblioteca  [pygame](https://www.pygame.org/news), criada para aplicações multimídia.
 
