@@ -1,4 +1,4 @@
-# Tatics Game Engine
+# Simian 2d Game Engine
 
 
 
