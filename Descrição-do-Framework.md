@@ -45,19 +45,19 @@ Um _game object_ é a estrutura fundamental utilizada no desenvolvimento de um j
 
 O _simian_ deve permitir ao desenvolvedor criar seus próprios game objects, sobrescrevendo métodos básicos que serão executados a cada frame pela engine. Além disso, deve ser possível adicionar múltiplos game objects em cenas.
 
-#### 2.3.1 Animações
+#### Animações
 
 A _engine_ deve permitir o **gerenciamento** das animações do jogo por meio de _sprites_. Uma _sprite_ é um conjunto de imagens que é integrada para criar movimento. Esse gerenciamento deve acontecer possibilitando ao desenvolvedor definir a posição da animação, velocidade, se a animação se repete ou não, entre outros aspectos.
 
-#### 2.3.2 Cenas
+#### Cenas
 
 A estrutura de cenas em uma engine é a estrutura responsável por gerenciar as telas do jogo, mudanças entre fases, carregamento de objetos específicos a cada tela, entre outros. O _simian_ deve permitir ao desenvolvedor a **criar novas cenas**, **adicionar game objects em cada cena**, **mudar entre uma cena e outra**, etc.
 
-#### 2.3.3 Músicas
+#### Músicas
 
 O _simian_ deve permitir com que o desenvolvedor insira músicas, tanto em suas cenas quanto em seus game objects. Deve ser possível pausar, resumir e iniciar uma música, definir até onde esta irá ser tocada, se irá se repetir, etc.
 
-#### 2.3.4 Efeitos sonoros
+#### Efeitos sonoros
 
 Deve ser possível ao desenvolvedor efeitos sonoros em seus game objects, podendo iniciá-los a qualquer momento.
 
