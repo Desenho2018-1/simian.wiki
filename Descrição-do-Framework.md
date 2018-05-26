@@ -39,7 +39,7 @@ Para a implementação do tatics framework será utilizada a seguinte tecnologia
 
 O _simian_ deve permitir que o desenvolvedor configura alguns aspectos de seu jogo por meio de objetos ou um arquivo de configuração. Essas configurações podem ser relacionadas ao _framerate_ do jogo, tamanho da tela, entre outros aspectos.
 
-#### 2.3.1 Game Objects
+#### Game Objects
 
 Um _game object_ é a estrutura fundamental utilizada no desenvolvimento de um jogo. Qualquer coisa que deve ser atualizada e/ou desenhada em um jogo é um gameobject.
 
@@ -55,10 +55,15 @@ A estrutura de cenas em uma engine é a estrutura responsável por gerenciar as 
 
 #### 2.3.3 Músicas
 
+O _simian_ deve permitir com que o desenvolvedor insira músicas, tanto em suas cenas quanto em seus game objects. Deve ser possível pausar, resumir e iniciar uma música, definir até onde esta irá ser tocada, se irá se repetir, etc.
 
 #### 2.3.4 Efeitos sonoros
 
+Deve ser possível ao desenvolvedor efeitos sonoros em seus game objects, podendo iniciá-los a qualquer momento.
+
 #### Física
 
+O _simian_ deve oferecer uma estrutura que facilite o cálculo da física dos jogos, realizando este calculo separadamente a 
+atualização dos game objects a cada frame.
 
 [pygame]:https://www.pygame.org/news
