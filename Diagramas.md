@@ -7,6 +7,7 @@
 | Roger Lenke | 21/05 |
 | Roger Lenke | 25/05 |
 | Roger Lenke | 29/05|
+|Josué Nascimento|30/05|
 
 ## 1. Introdução
 
@@ -43,4 +44,4 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 ### 2.3 Diagrama
 
 [[FrameworkClassDiagram.png]]
-[[ampliar]](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/FrameworkClassDiagram.png)
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/FrameworkClassDiagram.png)
