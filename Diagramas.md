@@ -43,3 +43,4 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 ### 2.3 Diagrama
 
 [[FrameworkClassDiagram.png]]
+[[ampliar]](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/FrameworkClassDiagram.png)
