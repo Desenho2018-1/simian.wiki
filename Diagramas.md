@@ -9,7 +9,7 @@
 | Roger Lenke | 29/05|
 |Josué Nascimento|30/05|
 |Josué Nascimento|01/06|
-|Josué Nascimento|04/06|
+|Fabíola Fleury|04/06|
 
 ## 1. Introdução
 
