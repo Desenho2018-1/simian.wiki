@@ -10,6 +10,7 @@
 |Josué Nascimento|30/05|
 |Josué Nascimento|01/06|
 |Fabíola Fleury|04/06|
+|Matheus Joranhezon|04/06|
 
 ## 1. Introdução
 
@@ -44,6 +45,10 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Sound|Classe que representa um som em si.|
 
 ### 2.3 Diagrama
+
+Versão 4
+[[/img/FrameworkClassDiagram4.jpg]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram4.jpg)
 
 Versão 3
 [[/img/FrameworkClassDiagram3.png]]
