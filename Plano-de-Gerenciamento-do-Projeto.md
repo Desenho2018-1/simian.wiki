@@ -30,11 +30,11 @@ O escopo inicial do projeto foi documentado [aqui](https://github.com/Desenho201
 
 O cronograma é baseado nas datas definidas por meio de plano de ensino da disciplina relacionadas ao Módulo II - Arquitetura de software. Este módulo possui duas entregas, o ponto de controle 1, inicial, com data em 21/05/2018, e a entrega final em 18/06/2018.
 
-11/05/2018: Primeira Aula do módulo
-11/05/2019-21/05/2018: Preparação do projeto e estudos do conteúdo  
-22/05/2018 - 01/06/2018: Ciclo 1
-02/06/2018 - 15/06/2018: Ciclo 2
-16/06/2018 - 18/06/2018: Finalização e entrega do trabalho
+* 11/05/2018: Primeira Aula do módulo
+* 11/05/2019-21/05/2018: Preparação do projeto e estudos do conteúdo  
+* 22/05/2018 - 01/06/2018: Ciclo 1
+* 02/06/2018 - 15/06/2018: Ciclo 2
+* 16/06/2018 - 18/06/2018: Finalização e entrega do trabalho
 
 # Monitoramento e Controle
 
