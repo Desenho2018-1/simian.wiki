@@ -9,5 +9,7 @@
 
 ### :clipboard: Comunidade
  :round_pushpin: [Contribuindo para o projeto](https://github.com/Desenho2018-1/simian/blob/master/docs/CONTRIBUTING.md)
+
  :round_pushpin: [Código de Conduta](https://github.com/Desenho2018-1/simian/blob/master/docs/CODE_OF_CONDUCT.md)
+
  :round_pushpin: [Template para PR](https://github.com/Desenho2018-1/simian/blob/master/docs/pull_request_template.md)
