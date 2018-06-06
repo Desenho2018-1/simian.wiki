@@ -12,6 +12,7 @@
 |Fabíola Fleury|04/06|
 |Matheus Joranhezon|04/06|
 | Álax Alves | 06/06 |
+| Roger Lenke | 06/06 |
 
 ## 1. Introdução
 
@@ -47,7 +48,7 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 
 ### 2.3 Diagrama
 Versão 6
-[/img/FrameworkClassDiagram6.jpg]]
+[[/img/FrameworkClassDiagram6.jpg]]
 [Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram6.jpg)
 
 Versão 4
