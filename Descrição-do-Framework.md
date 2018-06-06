@@ -5,6 +5,7 @@
 | Roger Lenke | 20/05 |
 | Fabíola Fleury | 25/05 |
 | Roger Lenke | 25/05 |
+| Álax Alves | 05/06 |
 
 ## 1. SimianFramework
 
@@ -22,16 +23,18 @@ Frameworks podem ser agrupados em relação a como sua reutilização é feita. 
 
 * <b>Caixa cinza:</b> Os frameworks caixa cinza são frameworks que combinam a decomposição e a facilidade de uso dos frameworks caixa preta com a extensibilidade dos frameworks caixa branca.
 
-O _Simian_ será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Ale´m disso, os componentes de um jogo, sejam texto, cenas, tabuleiro, as ações dos jogadores, sprites são abstrações fundamentais, porém devem ser bastante flexíveis para a adequação ao contexto de cada desenvolvedor, o que também apoia a utilização de frameworks caixa branca, bem como frisa a necessidade de uma boa documentação para utilização da game engine. 
+O _Simian_ será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, os componentes de um jogo, sejam texto, cenas, tabuleiro, as ações dos jogadores, sprites são abstrações fundamentais, porém devem ser bastante flexíveis para a adequação ao contexto de cada desenvolvedor, o que também apoia a utilização de frameworks caixa branca, bem como frisa a necessidade de uma boa documentação para utilização da game engine. 
 
 Ainda neste contexto, componentes como músicas, efeitos sonoros e animações, são parte de um jogo porém o desenvolvedor não precisa redefinir a lógica por trás do funcionamento destes, apenas utilizam por meio de composições. Sendo assim, assemelha-se a utilização de caixa preta. 
+
+De modo que ao incorporarmos essas duas premissas presentes em nosso contexto, foi bastante claro ver que tínhamos um framework de caixa cinza em nossas mãos, já que é evidente a presença de aspectos inerentes a caixa branca e caixa preta.
 
 
 ### 2.2 Tecnologia de apoio utilizada para a implementação do framework
 
 Para a implementação do tatics framework será utilizada a seguinte tecnologia:
 
-* [**pygame**][pygame] : Uma biblioteca para python escrita sando como base a biblioteca, em linguagem C, Simple DirectMedia Layer (SDL) para construção de aplicações multimídia como arte digital, música e jogos.
+[**pygame**][pygame] : Uma biblioteca para python escrita sendo como base a biblioteca, em linguagem C, Simple DirectMedia Layer (SDL) para construção de aplicações multimídia como arte digital, música e jogos. Pygame é uma game engine, ou seja,  é um software ou um conjunto de bibliotecas usado na simplificação do desenvolvimento de jogos, que irá abstrair todas as funções visuais e de processamento como base do código, e a essência do jogo como a estratégia, o design e a ideia principal que serão realmente pensadas e estudadas para o jogo.
 
 ### 2.3 Funcionalidades
 
@@ -63,7 +66,9 @@ Deve ser possível ao desenvolvedor efeitos sonoros em seus game objects, podend
 
 #### Física
 
-O _simian_ deve oferecer uma estrutura que facilite o cálculo da física dos jogos, realizando este calculo separadamente a 
+O _simian_ deve oferecer uma estrutura que facilite o cálculo da física dos jogos, realizando este cálculo separadamente a 
 atualização dos game objects a cada frame.
 
-[pygame]:https://www.pygame.org/news
+## Referências
+
+- [pygame]:https://www.pygame.org/news
