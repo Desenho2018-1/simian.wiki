@@ -11,6 +11,7 @@
 |Josué Nascimento|01/06|
 |Fabíola Fleury|04/06|
 |Matheus Joranhezon|04/06|
+| Álax Alves | 06/06 |
 
 ## 1. Introdução
 
@@ -30,7 +31,7 @@ O hot_spots podem ser identificados no diagrama pelas classes verdes.
 
 ### 2.2 _Frozen Spots_ 
 
-Frozen Spots definem a arquitetura básica do framework, são aspectos dos quais não poderão ser mudados em cada instância do do framework. Esses pontos também são chamamos de core do framework.
+Frozen Spots definem a arquitetura básica do framework, são aspectos dos quais não poderão ser mudados em cada instância do do framework. Esses pontos também são chamamos de core do framework. Os Frozen Spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles. Estes permanecem físicos no framework.
 
 Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 
