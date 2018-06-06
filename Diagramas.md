@@ -46,6 +46,9 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Sound|Classe que representa um som em si.|
 
 ### 2.3 Diagrama
+Versão 6
+[/img/FrameworkClassDiagram6.jpg]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram6.jpg)
 
 Versão 4
 [[/img/FrameworkClassDiagram4.jpg]]
