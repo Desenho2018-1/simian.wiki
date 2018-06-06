@@ -1,6 +1,11 @@
 | Autor | Data |   
 | ----- | ----- |
 | Fabíola Fleury| 05/06 |
+| Álax Alves| 05/06 |
+
+# Introdução
+
+O seguinte documento tem como objetivo, em termos simples, mostrar todo o processo seguido pelo time para o gerenciamento do projeto. Isso irá incluir o ciclo de vida do projeto, requisitos, estratégias de gerência e de maneira geral os rituais adotados para monitoramento e controle do projeto.
 
 # Visão Geral do Documento
 
@@ -28,7 +33,7 @@ O escopo inicial do projeto foi documentado [aqui](https://github.com/Desenho201
 
 ## Cronograma
 
-O cronograma é baseado nas datas definidas por meio de plano de ensino da disciplina relacionadas ao Módulo II - Arquitetura de software. Este módulo possui duas entregas, o ponto de controle 1, inicial, com data em 21/05/2018, e a entrega final em 18/06/2018.
+O cronograma é baseado nas datas definidas por meio de plano de ensino da disciplina relacionadas ao Módulo II - Arquitetura de software. Este módulo possui duas entregas, o ponto de controle 1, inicial, com data em 21/05/2018, e a entrega final em 18/06/2018. De modo que o cronograma foi idealizado da seguinte forma:
 
 * 11/05/2018: Primeira Aula do módulo
 * 11/05/2019 - 21/05/2018: Preparação do projeto e estudos do conteúdo  
@@ -38,7 +43,8 @@ O cronograma é baseado nas datas definidas por meio de plano de ensino da disci
 
 # Monitoramento e Controle
 
-Para acompanhamento do fluxo de trabalho e andamento do projeto, será utilizada a metodologia Kanban. O grupo ficará responsável por este monitoramento e pelo controle do projeto por meio da visualização das issues que serão transportadas nas colunas do kanban de acordo com seu estado atual.
+Para acompanhamento do fluxo de trabalho e andamento do projeto, será utilizada a metodologia Kanban, como já bem explicado em seção anterior, de maneira que o grupo ficará responsável pelo monitoramento e controle do projeto por meio da visualização das issues que serão transportadas nas colunas do kanban de acordo com seu estado atual.
+Escolheu-se essa técnica já que torna-se simples acompanhar e administrar os passos de cada projeto, sendo possível aprimorar a sua gestão e tornar as operações mais eficientes, além de ser visível a qualquer _stakeholder_.
 
 # Referências 
 
