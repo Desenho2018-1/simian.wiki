@@ -1,18 +1,17 @@
 # Simian 2d Game Engine
 
-
-
+Esta Game Engine busca encapsular a utilização da biblioteca [Pygame](https://www.pygame.org/wiki/about) e abstrair sua utilização, acelerando o desenvolvimento de jogos com python sem exigir grandes conhecimentos e entendimento do funcionamento interno de uma Game Engine, mantendo o foco do desenvolvedor no jogo e nas suas regras. 
 
 ## Equipe
 | Nome | E-mail | GitHub |
 | ---- | ------ | ------ |
 | Álax de Carvalho Alves | alaxallves@gmail.com | [@alaxalves](https://github.com/alaxalves) |
 | Fabíola Fleury | fabiola.mfleury@gmail.com | [@fabiolamfleury](https://github.com/fabiolamfleury) |
-| Hugo Neves | hugonvsc@gmail.com | [@hugonxc](https://github.com/hugonxc) |
+| Hugo Neves Carvalho | hugonvsc@gmail.com | [@hugonxc](https://github.com/hugonxc) |
 | Josué Nascimento | josuetk63@gmail.com | [@josutk](https://github.com/josutk) |
 | Matheus Joranhezon | mjoranhezon@gmail.com | [@Joranhezon](https://github.com/Joranhezon) |
-| Pablo Diego | pablodiegoss@hotmail.com | [@pablodiegoss](https://github.com/pablodiegoss) |
-| Rodrigo Oliveira | rodrigo.redcode@gmail.com | [@rodrigocam](https://github.com/rodrigocam) |
+| Pablo Diego Silva da Silva| pablodiegoss@hotmail.com | [@pablodiegoss](https://github.com/pablodiegoss) |
+| Rodrigo Oliveira Campos | rodrigo.redcode@gmail.com | [@rodrigocam](https://github.com/rodrigocam) |
 | Roger Lenke | rogerlenke@gmail.com | [@Rdlenke](https://github.com/Rdlenke) |
 
 ## Colaboradores
