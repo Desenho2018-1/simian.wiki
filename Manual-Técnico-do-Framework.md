@@ -1,6 +1,7 @@
 | Autor | Data |   
 | ----- | ----- |
 | Álax Alves| 07/06 |
+| Fabíola Fleury | 08/06 |
 
 ## Simian
 
@@ -15,7 +16,7 @@ Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair
 
 ## Como utilizar
 
-Colocar aqui como herdar as classes e utilizar as abstrações feitas de maneira geral.
+Neste framework, a maioria das classes são frozen spots e devem ser usadas por meio de composições e associações. Porém, outras classes, devem ser usadas por meio de herança.
 
 ## PyPi
 
