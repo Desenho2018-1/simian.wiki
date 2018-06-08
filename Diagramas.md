@@ -7,12 +7,13 @@
 | Roger Lenke | 21/05 |
 | Roger Lenke | 25/05 |
 | Roger Lenke | 29/05|
-|Josué Nascimento|30/05|
-|Josué Nascimento|01/06|
-|Fabíola Fleury|04/06|
-|Matheus Joranhezon|04/06|
+| Josué Nascimento |30/05|
+| Josué Nascimento |01/06|
+| Fabíola Fleury |04/06|
+| Matheus Joranhezon |04/06|
 | Álax Alves | 06/06 |
 | Roger Lenke | 06/06 |
+| Matheus Joranhezon | 08/06 |
 
 ## 1. Introdução
 
@@ -47,6 +48,11 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Sound|Classe que representa um som em si.|
 
 ### 2.3 Diagrama
+
+Versão 7
+[[/img/FrameworkClassDiagram7.jpg]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram7.jpg)
+
 Versão 6
 [[/img/FrameworkClassDiagram6.jpg]]
 [Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram6.jpg)
