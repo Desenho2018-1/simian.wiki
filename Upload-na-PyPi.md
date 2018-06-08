@@ -25,7 +25,7 @@ Isso irá criar uma pasta chamada `dist` em seu repositório.
 7. Faça o upload do seu pacote recém criado usando o Twine.
 `twine upload -u nome-do-usuario -p senha-do-usuario dist/*`
 
-## Configurando deploy contínuo no Travis CI para o PyPi em X passos
+## Configurando deploy contínuo no Travis CI para o PyPi em 3 passos
 
 ### Passos:
 
