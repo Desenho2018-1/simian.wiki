@@ -1,4 +1,8 @@
-# Simian 2d Game Engine
+<p align="center">
+<img src="https://i.imgur.com/ybHzUhW.png">
+</p>
+
+# Simian Engine
 
 Esta Game Engine busca encapsular a utilização da biblioteca [Pygame](https://www.pygame.org/wiki/about) e abstrair sua utilização, acelerando o desenvolvimento de jogos com python sem exigir grandes conhecimentos e entendimento do funcionamento interno de uma Game Engine, mantendo o foco do desenvolvedor no jogo e nas suas regras.
 
