@@ -15,4 +15,4 @@
 
  :round_pushpin: [Template para PR](https://github.com/Desenho2018-1/simian/blob/master/docs/pull_request_template.md)
 
-:round_pushpin: [Como realizar deploy na PyPi](https://github.com/Desenho2018-1/simian/wiki/Como-realizar-deploy-na-PyPi)
+:round_pushpin: [Upload na PyPi](https://github.com/Desenho2018-1/simian/wiki/Upload-na-PyPi)
