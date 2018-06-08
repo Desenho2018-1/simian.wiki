@@ -1,6 +1,7 @@
 | Autor | Data |   
 | ----- | ----- |
 | Álax Alves| 07/06 |
+| Álax Alves| 08/06 |
 
 ## Fazendo upload para o PyPi em 7 passos
 
@@ -21,5 +22,43 @@
 
 Isso irá criar uma pasta chamada `dist` em seu repositório.
 
-7. Faça o upload do seu pacote recém criado usando o Twine:
+7. Faça o upload do seu pacote recém criado usando o Twine.
 `twine upload -u nome-do-usuario -p senha-do-usuario dist/*`
+
+## Configurando deploy contínuo no Travis CI para o PyPi em X passos
+
+### Passos:
+
+1. Tendo configurado uma primeira vez o [Upload na PyPi](#fazendo-upload-para-o-pypi-em-7-passos), coloque em seu `.travis.yml` a seguinte _task_, por exemplo.
+
+```
+deploy:
+  provider: pypi
+  user: username-in-pypi
+  password: password-in-pypi
+  on:
+    branch: choose-an-stable-branch
+```
+O travis dá suporte ao PyPi por padrão, de modo que apenas colocando os _steps_ acima você terá configurado o deploy automatizado.
+
+2. Claro que você não quer sua senha no PyPi acessível ao mundo, por isso encripte a sua senha usando a _gem_, ou pacote do travis.
+    a. Baixe a gem do travis:
+    ```
+    gem install travis
+    ```
+    
+    b. Encripte a sua senha do PyPi:
+    ```
+    travis encrypt --add deploy.password
+    ```
+
+3. Após isso a gem irá automaticamente encriptar sua senha no `.travis.yml` e seu yml irá ficar algo como:
+```
+deploy:
+  provider: pypi
+  user: username-in-pypi
+  password:
+    secure: aqui-irá-aparecer-uma-hash-enorme-que-representa-a-sua-senha-encriptada
+  on:
+    branch: master
+```
