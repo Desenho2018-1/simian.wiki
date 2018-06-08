@@ -6,6 +6,8 @@
 | Fabíola Fleury | 25/05 |
 | Roger Lenke | 25/05 |
 | Álax Alves | 05/06 |
+| Matheus Joranhezon | 08/06 |
+
 
 ## 1. SimianFramework
 
