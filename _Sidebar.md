@@ -2,6 +2,7 @@
  :round_pushpin: [Plano de Gerenciamento do Projeto](https://github.com/Desenho2018-1/simian/wiki/Plano-de-Gerenciamento-do-Projeto)
 
  :round_pushpin: [Engenharia de Requisitos](https://github.com/Desenho2018-1/simian/wiki/Engenharia-de-Requisitos)
+
 ### :memo: Arquitetura
  :bookmark_tabs: [Descrição do Framework](https://github.com/Desenho2018-1/pan-pan-framework/wiki/Descri%C3%A7%C3%A3o-do-framework)
 
@@ -13,3 +14,5 @@
  :round_pushpin: [Código de Conduta](https://github.com/Desenho2018-1/simian/blob/master/docs/CODE_OF_CONDUCT.md)
 
  :round_pushpin: [Template para PR](https://github.com/Desenho2018-1/simian/blob/master/docs/pull_request_template.md)
+
+:round_pushpin: [Como realizar deploy na PyPi](https://github.com/Desenho2018-1/simian/wiki/Como-realizar-deploy-na-PyPi)
