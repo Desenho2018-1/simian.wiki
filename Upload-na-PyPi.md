@@ -34,10 +34,10 @@ Isso irá criar uma pasta chamada `dist` em seu repositório.
 ```
 deploy:
   provider: pypi
-  user: username-in-pypi
-  password: password-in-pypi
+  user: username-no-pypi
+  password: senha-no-pypi
   on:
-    branch: choose-an-stable-branch
+    branch: uma-branch-estável
 ```
 O travis dá suporte ao PyPi por padrão, de modo que apenas colocando os _steps_ acima você terá configurado o deploy automatizado.
 
@@ -56,9 +56,11 @@ O travis dá suporte ao PyPi por padrão, de modo que apenas colocando os _steps
 ```
 deploy:
   provider: pypi
-  user: username-in-pypi
+  user: username-no-pypi
   password:
     secure: aqui-irá-aparecer-uma-hash-enorme-que-representa-a-sua-senha-encriptada
   on:
-    branch: master
+    branch: uma-branch-estável
 ```
+
+E pronto! Temos configurado o deploy contínuo
