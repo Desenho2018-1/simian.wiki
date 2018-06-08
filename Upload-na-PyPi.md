@@ -63,4 +63,8 @@ deploy:
     branch: uma-branch-estável
 ```
 
-E pronto! Temos configurado o deploy contínuo
+E pronto! Temos configurado o deploy contínuo!
+
+## Referências
+ - [Publishing a Package to PyPI using Travis](https://openedx.atlassian.net/wiki/spaces/OpenOPS/pages/41911049/Publishing+a+Package+to+PyPI+using+Travis)
+- [PyPI deployment](https://docs.travis-ci.com/user/deployment/pypi/)
