@@ -2,6 +2,22 @@
 | ----- | ----- |
 | Álax Alves| 07/06 |
 | Álax Alves| 08/06 |
+| Álax Alves| 09/06 |
+
+## Como foi configurado no Simian
+
+```
+deploy:
+  - provider: pypi
+    user: alaxalves
+    password:
+      secure: A9BgjsRjxt.....
+    on:
+      branch: master
+      python: 3.5
+```
+
+O _stage_ de deploy do travis reconhece o PyPi como provedor default, o que facilita bastante a vida do desenvolvedor, daí é só adicionar as suas credenciais - encriptadas - e configurar algo a mais que deseja configurar, como a branch de deploy por exemplo.
 
 ## Fazendo upload para o PyPi em 7 passos
 
