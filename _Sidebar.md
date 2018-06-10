@@ -7,6 +7,8 @@
  :bookmark_tabs: [Descrição do Framework](https://github.com/Desenho2018-1/pan-pan-framework/wiki/Descri%C3%A7%C3%A3o-do-framework)
 
  :bookmark_tabs: [Diagramas](https://github.com/Desenho2018-1/pan-pan-framework/wiki/Diagramas)
+ 
+ 📚 [Estilos e Padrões Arquiteturais](https://github.com/Desenho2018-1/simian/wiki/Estilos-e-Padr%C3%B5es-Arquiteturais)
 
 ### :clipboard: Comunidade
  :round_pushpin: [Contribuindo para o projeto](https://github.com/Desenho2018-1/simian/blob/master/docs/CONTRIBUTING.md)
