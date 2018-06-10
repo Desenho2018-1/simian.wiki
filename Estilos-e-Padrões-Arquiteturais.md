@@ -64,7 +64,10 @@ A pygame é uma biblioteca escrita para utilização em python das funcionalidad
 
 ### Game engine simian
 
+A _game engine_ simian é um _framework_ em python que utiliza a biblioteca pygame como base para estruturação de jogos 2D. Ela gerencia a parte da física do jogo, renderização de gráficos, sistemas de áudio e também define a estrutura para desenvolvimento de um jogo.
+
 ### Aplicações de jogos
+Desenvolvedores de jogos podem utilizar a estruturação e as classes providas pela _game engine_ simian para criação de seus jogos, definido aspectos particulares como seus game assets, arte do jogo e regras.
 
 ## Orientado a Serviços
  
