@@ -48,5 +48,5 @@ Escolheu-se essa técnica já que torna-se simples acompanhar e administrar os p
 
 # Referências 
 
-Duncan, W. R. (1996). A guide to the project management body of knowledge.
+Duncan, W. R. (1996). A guide to the project management body of knowledge.<br>
 Jyothi, V. E., & Rao, K. N. (2012). Effective Implementation of Agile Practices-Incoordination with Lean Kanban. International Journal on Computer Science and Engineering, 4(1), 87.
