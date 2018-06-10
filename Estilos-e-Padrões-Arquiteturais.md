@@ -47,9 +47,18 @@ Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame
 
 ## N-camadas
 
-A organização da _game engine_ desenvolvida pode ser abstraída para camadas. Os servidos por ela providos, são de uma camada inferior, fornecendo core do processamento do jogo, a camada superior, o jogo, é 
+A organização da _game engine_ desenvolvida pode ser abstraída para camadas, cada uma provendo serviços necessários para o funcionamento da camada superior. Cada camada será explicada abaixo da imagem seguindo a ordem bottom-up.
 
-Simple DirectMedia Layer (SDL library)
+![Layer Diagram](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/LayerDiagram.png)
+
+
+### SDL - Biblioteca Simple DirectMedia Layer
+
+### Biblioteca pygame
+
+### Game engine simian
+
+### Aplicações de jogos
 
 ## Orientado a Serviços
  
@@ -69,5 +78,5 @@ Simple DirectMedia Layer (SDL library)
 
 # Referências
 
-Gregory, Jason. Game engine architecture. AK Peters/CRC Press, 2014.
-Serrano, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.
+* Gregory, Jason. Game engine architecture. AK Peters/CRC Press, 2014.
+* Serrano, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.
