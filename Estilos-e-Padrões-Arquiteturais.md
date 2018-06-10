@@ -49,12 +49,18 @@ Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame
 
 A organização da _game engine_ desenvolvida pode ser abstraída para camadas, cada uma provendo serviços necessários para o funcionamento da camada superior. Cada camada será explicada abaixo da imagem seguindo a ordem bottom-up.
 
-![Layer Diagram](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/LayerDiagram.png)
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/LayerDiagram.png" width="200">
+</p>
 
 ### SDL - Biblioteca Simple DirectMedia Layer
 
+O SDL é uma biblioteca escrita em C voltada para aplicações em C++ e Objective C provendo uma abstração de camada de hardware para componentes de multimídia. Ela provê suporte para operações com pixels 2D, som, acesso a arquivos, eventos de dispositivos de entrada, threading e tempo. Dessa forma ela facilita a criação de aplicações que usam sistemas multimídias em diferentes plataformas.
+
 ### Biblioteca pygame
+
+A pygame é uma biblioteca escrita para utilização em python das funcionalidades da SDL, provendo estes serviços em uma linguagem de mais alto nível e facilitando a utilização para desenvolvedores de jogos em python.
 
 ### Game engine simian
 
