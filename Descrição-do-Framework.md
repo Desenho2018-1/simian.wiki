@@ -7,11 +7,13 @@
 | Roger Lenke | 25/05 |
 | Álax Alves | 05/06 |
 | Matheus Joranhezon | 08/06 |
-
+| Álax Alves | 09/06 |
 
 ## 1. SimianFramework
 
 O _Simian_ é um framework pensado para fornecer uma game engine utilizando a biblioteca  [pygame](https://www.pygame.org/news), criada para aplicações multimídia.
+
+Este framework é construído utilizando a linguagem de programação Python. A distribuição, por sua vez, é dada por meio de um Python Index Package (PIP).
 
 ## 2. Características do Framework
 
