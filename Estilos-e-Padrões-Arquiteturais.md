@@ -46,3 +46,7 @@ Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame
 ## Filtros e dutos
 
 ## Repositório
+
+# Referências
+
+SERRANO, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.
