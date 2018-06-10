@@ -26,6 +26,9 @@ VIDEORESIZE      size, w, h
 VIDEOEXPOSE      none
 USEREVENT        code
 ```
+
+Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame.org/docs/ref/event.html). Subsistemas devem avisar ao módulo pygame.event que desejam se subscrever para eventos específicos. É implementado usando o padrão de projeto _Observer_.
+
 ## Orientado a Serviços
  
 # Outros Estilos Arquiteturais estudados
