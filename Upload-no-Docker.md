@@ -70,4 +70,16 @@ Confira sua mais nova imagem em https://hub.docker.com/r/nome-de-usuario/nome-da
 
 ### Passos:
 
-1. Tendo configurado uma primeira vez o [Upload na PyPi](#fazendo-upload-para-o-pypi-em-7-passos), coloque em seu `.travis.yml` a seguinte _task_, por exemplo.
+1. Escreva um script que execute os passos para deploy.
+
+2. Tendo configurado uma primeira vez o [Upload no Docker](#fazendo-upload-para-o-docker-em-5-passos), coloque em seu `.travis.yml` a seguinte _task_, por exemplo.
+
+```
+deploy:
+  - provider: script
+    script: caminho/para/o/seu/script.sh
+    on:
+      branch: master
+```
+
+E Pronto! Está configurado o deploy no DockerHub.
