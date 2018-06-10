@@ -11,6 +11,12 @@ A maioria dos jogos de duas ou três dimensões são caracterizados dentro da ci
 
 # Qual é o significado de game engine?
 
+A partir dos meados de 1990, os jogos desenvolvedores começaram a separar o core do sistema, a parte de colisões, renderização de gráficos, sistemas de áudio, da outra parte específica que contém as artes, os mundos de jogos, e regras que definem a experiência do jogador. Assim, percebeu-se a possibilidade de reutilizar algumas partes para o desenvolvimento de novos jogos.
+
+Dessa forma, uma _game engine_ pode ser definida como um software que pode ser utilizado como alicerce para vários jogos diferentes sem nenhuma maior modificação. Como seria impossível criar uma _game engine_ capaz de ser reutilizada para todos os tipos de jogos existentes, elas costumam ser específicas, sejam para tipos de hardware, com por exemplo para jogos mobile, ou seja para tipos de jogos, como para RPG, ou jogos 3D.
+
+No caso particular do nosso projeto **simian**, estamos implementando uma _game engine_ para jogos de duas dimensões (2D) em computadores (Windows, Linux e Mac OS).
+
 
 
 # Estilos arquiteturais evidenciados no projeto Simian
