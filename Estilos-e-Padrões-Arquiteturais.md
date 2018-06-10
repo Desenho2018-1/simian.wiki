@@ -2,6 +2,9 @@
 | ----- | ----- |
 | Fabíola Fleury| 10/06 |
 
+# Introdução
+
+No início da sua produção, jogos digitais possuíam códigos muitos específicos, tanto em relação ao jogo quanto ao _hardware_ que ele era especificamente fabricado para rodar. Atualmente, o mercado de jogos possui rendimentos anuais que giram em bilhões, e jogos funcionam em diversas plataformas sejam computadores, vídeo games ou mobile. Dessa forma, é fundamental a reutilização em diferentes níveis durante projetos, e assim, o estudo baseado em arquitetura de software voltada para jogos.
 
 # Estilos arquiteturais evidenciados no projeto Simian
 
@@ -49,4 +52,5 @@ Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame
 
 # Referências
 
-SERRANO, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.
+Gregory, Jason. Game engine architecture. AK Peters/CRC Press, 2014.
+Serrano, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.
