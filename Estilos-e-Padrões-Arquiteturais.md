@@ -6,6 +6,13 @@
 
 No início da sua produção, jogos digitais possuíam códigos muitos específicos, tanto em relação ao jogo quanto ao _hardware_ que ele era especificamente fabricado para rodar. Atualmente, o mercado de jogos possui rendimentos anuais que giram em bilhões, e jogos funcionam em diversas plataformas sejam computadores, vídeo games ou mobile. Dessa forma, é fundamental a reutilização em diferentes níveis durante projetos, e assim, o estudo baseado em arquitetura de software voltada para jogos.
 
+A maioria dos jogos de duas ou três dimensões são caracterizados dentro da ciência da computação como "soft real-time interactive agent-based computer simulations". São aproximações e simplificações da realidade, baseadas em interações entre agentes, os diferentes componentes dos jogos sejam personagens, veículos, pontos ou outros. Isso faz com que jogos sejam em sua maioria implementados em linguagens orientadas à objetos.
+
+
+# Qual é o significado de game engine?
+
+
+
 # Estilos arquiteturais evidenciados no projeto Simian
 
 ## Orientado a eventos
