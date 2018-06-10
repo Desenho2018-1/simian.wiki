@@ -45,6 +45,12 @@ USEREVENT        code
 
 Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame.org/docs/ref/event.html). Subsistemas devem avisar ao módulo pygame.event que desejam se subscrever para eventos específicos. É implementado usando o padrão de projeto _Observer_.
 
+## N-camadas
+
+A organização da _game engine_ desenvolvida pode ser abstraída para camadas. Os servidos por ela providos, são de uma camada inferior, fornecendo core do processamento do jogo, a camada superior, o jogo, é 
+
+Simple DirectMedia Layer (SDL library)
+
 ## Orientado a Serviços
  
 # Outros Estilos Arquiteturais estudados
@@ -56,8 +62,6 @@ Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame
 ## P2P
 
 ## Objetos distribuídos
-
-## N-camadas
 
 ## Filtros e dutos
 
