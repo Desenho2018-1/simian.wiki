@@ -8,6 +8,7 @@
 | Álax Alves | 05/06 |
 | Matheus Joranhezon | 08/06 |
 | Álax Alves | 09/06 |
+| Hugo Carvalho | 10/06 |
 
 ## 1. SimianFramework
 
@@ -72,6 +73,10 @@ Deve ser possível ao desenvolvedor efeitos sonoros em seus game objects, podend
 O _simian_ deve oferecer uma estrutura que facilite o cálculo da física dos jogos, realizando este cálculo separadamente a 
 atualização dos game objects a cada frame.
 
+#### Periféricos
+
+O _simian_ deve disponibilizar classes e métodos para que o usuário possa obter dados dos periféricos conectados ao ambiente, por exemplo: alguma tecla ou botão do mouse é pressionada. Desse modo é o usuário é capaz de controlar todo o jogo utilizando estes recursos.  
+
 ## Referências
 
-- [pygame]:https://www.pygame.org/news
+- PyGame: https://www.pygame.org/news
