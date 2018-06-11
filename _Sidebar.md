@@ -10,6 +10,8 @@
  
  📚 [Estilos e Padrões Arquiteturais](https://github.com/Desenho2018-1/simian/wiki/Estilos-e-Padr%C3%B5es-Arquiteturais)
 
+:books: [Manual Técnico do Framework](https://github.com/Desenho2018-1/simian/wiki/Manual-T%C3%A9cnico-do-Framework)
+
 ### :clipboard: Comunidade
  :round_pushpin: [Contribuindo para o projeto](https://github.com/Desenho2018-1/simian/blob/master/docs/CONTRIBUTING.md)
 
