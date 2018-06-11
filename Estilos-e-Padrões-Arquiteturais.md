@@ -1,6 +1,7 @@
 | Autor | Data |   
 | ----- | ----- |
 | Fabíola Fleury| 10/06 |
+| Álax Alves| 11/06 |
 
 # Introdução
 
@@ -16,8 +17,6 @@ A partir dos meados de 1990, os jogos desenvolvedores começaram a separar o cor
 Dessa forma, uma _game engine_ pode ser definida como um software que pode ser utilizado como alicerce para vários jogos diferentes sem nenhuma maior modificação. Como seria impossível criar uma _game engine_ capaz de ser reutilizada para todos os tipos de jogos existentes, elas costumam ser específicas, sejam para tipos de hardware, com por exemplo para jogos mobile, ou seja para tipos de jogos, como para RPG, ou jogos 3D.
 
 No caso particular do nosso projeto **simian**, estamos implementando uma _game engine_ para jogos de duas dimensões (2D) em computadores (Windows, Linux e Mac OS).
-
-
 
 # Estilos arquiteturais evidenciados no projeto Simian
 
@@ -43,7 +42,7 @@ VIDEOEXPOSE      none
 USEREVENT        code
 ```
 
-Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame.org/docs/ref/event.html). Subsistemas devem avisar ao módulo pygame.event que desejam se subscrever para eventos específicos. É implementado usando o padrão de projeto _Observer_.
+Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame.org/docs/ref/event.html). Subsistemas devem avisar ao módulo pygame.event que desejam se subscrever para eventos específicos. Basicamente, podemos dizer que a Pygame Event seria uma classe que conterá informações sobre algum evento que aconteceu no passado, de modo que esses eventos serão guardados em uma fila, assim você pode facilmente remover e adicionar eventos. Fica fácil ver que essa classe é implementada usando o padrão de projeto _Observer_. 
 
 ## N-camadas
 
