@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.imgur.com/ybHzUhW.png">
+<img src="https://www.favicon.cc/logo3d/154115.png">
 </p>
 
 # Simian Engine
