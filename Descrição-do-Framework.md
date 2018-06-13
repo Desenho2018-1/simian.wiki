@@ -9,6 +9,7 @@
 | Matheus Joranhezon | 08/06 |
 | Álax Alves | 09/06 |
 | Hugo Carvalho | 10/06 |
+| Matheus Joranhezon | 13/06 |
 
 ## 1. SimianFramework
 
@@ -28,11 +29,9 @@ Frameworks podem ser agrupados em relação a como sua reutilização é feita. 
 
 * <b>Caixa cinza:</b> Os frameworks caixa cinza são frameworks que combinam a decomposição e a facilidade de uso dos frameworks caixa preta com a extensibilidade dos frameworks caixa branca. Ou seja, fazem uso de hot e frozen spots.
 
-O _Simian_ será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que a produção de um framework caixa branca é mais fácil, o que o torna mais adequado para o desenvolvimento em um curto período de tempo. Além disso, os componentes de um jogo, sejam texto, cenas, tabuleiro, as ações dos jogadores, sprites são abstrações fundamentais, porém devem ser bastante flexíveis para a adequação ao contexto de cada desenvolvedor, o que também apoia a utilização de frameworks caixa branca, bem como frisa a necessidade de uma boa documentação para utilização da game engine. 
+O _Simian_ será desenvolvido como um **framework caixa cinza**. Essa decisão foi tomada pela equipe pelo fato de que os componentes de um jogo, sejam eles: texto, cenas, tabuleiro, ações de jogadores ou sprites são abstrações fundamentais que devem ser flexíveis o suficiente para a adequação ao contexto de cada desenvolvedor, de maneira que por vezes será preciso redefinir a lógica por trás da utilização de cada um desses itens. Tendo isso em vista, é importante frisar a necessidade de uma boa documentação para utilização da game engine, garantindo que exista uma boa explicação para o uso e modificação dos itens apresentados anteriormente. 
 
-Ainda neste contexto, componentes como músicas, efeitos sonoros e animações, são parte de um jogo porém o desenvolvedor não precisa redefinir a lógica por trás do funcionamento destes, apenas utilizam por meio de composições. Sendo assim, assemelha-se a utilização de caixa preta. De modo que ao incorporarmos essas duas premissas presentes em nosso contexto, foi bastante claro ver que tínhamos um framework de caixa cinza em nossas mãos, já que é evidente a presença de aspectos inerentes a caixa branca e caixa preta.
-
-Em suma, O Simian caracteriza-se como um framework caixa cinza. O que isso quer dizer? Quer dizer que ele possui elementos de frameworks caixa branca (white box) e caixa preta (black box). No caso de frameworks do tipo caixa branca, estes requerem que o usuário entenda os componentes internos do framework para usá-lo efetivamente. O comportamento, nesse caso, é estendido através da criação de subclasses, utilizando-se da herança. Por outro lado, um framework do tipo caixa preta não exige que o usuário compreenda profundamente seu funcionamento interno. Nota-se que o resto do framework é classificado como caixa preto.
+Entretanto, componentes como músicas, efeitos sonoros e animações também são partes fundamentais de um jogo. Porém, o desenvolvedor não precisa redefinir a lógica por trás do funcionamento destes, tendo em vista que este é padrão. Sendo assim, uma solução caixa branca não seria adequada para este contexto, necessitando a utilização de caixa preta. Ao se analisar que são necessárias soluções de tipos caixa branca e preta, o time de desenvolvimento do framework resolveu por caracterizar e desenvolver o _Simian_ como um framework caixa cinza.
 
 ### 2.2 Tecnologia de apoio utilizada para a implementação do framework
 
