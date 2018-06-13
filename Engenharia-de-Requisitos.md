@@ -1,7 +1,7 @@
 | Autor | Data |   
 | ----- | ----- |
 | Álax Alves| 05/06 |
-
+| Fabíola Fleury| 13/06 |
 # Introdução
 
 Podemos dizer que a engenharia de requisitos é uma forma apropriada para entender de fato o que o cliente deseja, ajuda a analisar essas necessidades e verificar a viabilidade das mesmas. Através da engenharia de requisitos é possível negociar prazos e definir um escopo claro por meio de uma especificação do sistema, tirando todas as possíveis ambiguidades que o projeto poderia vir a ter.
@@ -21,6 +21,8 @@ A estratégia de rastreabilidade dos requisitos tem início na Pré Rastreabilid
 Dentro do contexto do projeto, a elicitação de requisitos aconteceu em uma conversa entre os membros da equipe a respeito de quais abstrações seriam feitas de maneira a tornar a aplicação mais genérica, tendo em vista que não seria aproveitado o software anterior, implementado na primeira parte da disciplina.
 
 Após a conversa entre os membros da equipe, as issues foram inicialmente identificadas e associadas a sua label correspondente, de modo que fosse capaz dividi-las entre a equipe e separá-las para que fossem devidamente implementadas.
+
+Então, para assegurar-se da corretude dos requisitos inicialmente levantados, procurou-se apoio bibliográfico no que diz respeito a arquitetura de game engines, com apoio no livro "Game Engine Architecture" do autor Jason Gregory. Assim, foram verificados os requisitos e reformulados e inseridos novos quando necessários.
 
 # Labels
 
