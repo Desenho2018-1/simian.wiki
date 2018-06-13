@@ -14,6 +14,7 @@
 | Álax Alves | 06/06 |
 | Roger Lenke | 06/06 |
 | Matheus Joranhezon | 08/06 |
+| Álax Alves | 13/06 |
 
 ## 1. Introdução
 
@@ -24,9 +25,9 @@ O diagrama de classes é o diagrama principal utilizado para representar e docum
 
 Em relação à estrutura de um framework, as suas partes variáveis são chamadas de hot spots, já as fixas, são chamadas de frozen spots. Os frameworks em que os hot spots são implementados através da especialização de classes abstratas são chamados de frameworks de caixa branca. Já os frameworks em que os hot spots são implementados através da composição de componentes são chamados de frameworks de caixa preta.
 
-O hot_spots podem ser identificados no diagrama pelas classes verdes.
+Os hot spots podem ser identificados no diagrama pelas classes verdes.
 
-| Hot Spot | Descrição|   
+| Hot Spot | Descrição |   
 |:--:|:--:|
 |GameObject|Um GameObject é a estrutura fundamental da engine, que representa qualquer entidade que precise ser desenhada e/ou atualizada. O GameObject é implementado como um Hotspot, de maneira que o desenvolvedor consiga produzir os elementos do jogo de acordo com o contexto|
 |BaseScene| Uma Scene é a estrutura que controla vários GameObjects num contexto específico. Toda tela de um jogo é uma Scene. A classe BaseScene serve de estrutura base para que o desenvolvedor crie suas próprias telas.|
@@ -37,7 +38,7 @@ Frozen Spots definem a arquitetura básica do framework, são aspectos dos quais
 
 Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 
-| Frozen-Spot | Descrição|   
+| Frozen-Spot | Descrição |   
 |:--:|:--:|
 |GameEngine|A classe principal da Engine, que será utilizada pelo desenvolvedor pra incluir suas cenas personalizadas.|
 |WindowManager|Classe utilizada para definir e adquirir o _canvas_ do jogo.|
