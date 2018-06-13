@@ -1,16 +1,18 @@
 | Autor | Data |   
 | ----- | ----- |
-| Álax Alves| 05/06 |
-| Fabíola Fleury| 13/06 |
+| Álax Alves | 05/06 |
+| Fabíola Fleury | 13/06 |
+| Matheus Joranhezon | 13/06 |
+
 # Introdução
 
-Podemos dizer que a engenharia de requisitos é uma forma apropriada para entender de fato o que o cliente deseja, ajuda a analisar essas necessidades e verificar a viabilidade das mesmas. Através da engenharia de requisitos é possível negociar prazos e definir um escopo claro por meio de uma especificação do sistema, tirando todas as possíveis ambiguidades que o projeto poderia vir a ter.
+Podemos dizer que a engenharia de requisitos é uma forma apropriada para entender de fato o que o cliente deseja, ajuda a analisar suas necessidades, empencilhos e verificar a viabilidade das soluções possíveis. Através da engenharia de requisitos é possível negociar prazos, assim como definir um escopo claro por meio de uma especificação do sistema, reduzindo ao máximo as possíveis ambiguidades que o projeto poderia vir a ter.
 
 # Requisitos de Qualidade
 
-É conhecido que os requisitos de qualidade representam alguns desafios no decorrer do projeto, pois estes muitas vezes são difíceis de modelar, apresentam ambiguidade , acabam sendo ignorados durante o desenvolvimento porém tem sua função crítica para o desenvolvimento do projeto.
+Os requisitos de qualidade representam alguns desafios no decorrer do projeto, pois estes muitas vezes são de difícel modelagem, geralmente apresentam ambiguidade e podem acabam sendo ignorados durante o desenvolvimento, tendo em vista que os desenvolvedores irão priorizar a entrega do produto no prazo estabelecido, mesmo que isto faça com que a qualidade deste seja prejudicada. Porém sua existência é crítica para o decorrer do projeto, tendo em vista que tais requisitos é que irão determinar se o produto foi feito com qualidade ou não.
 
-Dentro do contexto do Simian, os requisitos de qualidade são mapeadas para as issues do Git e são organizadas no KanBan da equipe fornecido pela ferramenta ZenHub. Para visualizar a escrita de uma issue basta acessar o KanBan do projeto.
+Dentro do contexto do Simian, os requisitos de qualidade são mapeadas para as issues do Github, que são organizadas no KanBan da equipe fornecido pela ferramenta ZenHub. Para visualizar a escrita de uma issue basta acessar o KanBan do projeto.
 
 # Tracking
 
