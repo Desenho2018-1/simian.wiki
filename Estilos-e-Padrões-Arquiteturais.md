@@ -1,13 +1,14 @@
 | Autor | Data |   
 | ----- | ----- |
 | Fabíola Fleury| 10/06 |
-| Álax Alves| 11/06 |
+| Álax Alves | 11/06 |
+| Matheus Joranhezon | 13/06 |
 
 # Introdução
 
-No início da sua produção, jogos digitais possuíam códigos muitos específicos, tanto em relação ao jogo quanto ao _hardware_ que ele era especificamente fabricado para rodar. Atualmente, o mercado de jogos possui rendimentos anuais que giram em bilhões, e jogos funcionam em diversas plataformas sejam computadores, vídeo games ou mobile. Dessa forma, é fundamental a reutilização em diferentes níveis durante projetos, e assim, o estudo baseado em arquitetura de software voltada para jogos.
+No início da sua produção, jogos digitais possuíam códigos muitos específicos, tanto em relação ao jogo em si, quanto ao _hardware_ que ele era especificamente fabricado para rodar. Atualmente, o mercado de jogos possui rendimentos anuais que giram em torno de bilhões de dólares. Graças ao avanço do mercado, os jogos atuais muitas vezes são desenvolvidos para diversas plataformas diferentes, sejam elas: computadores, vídeo games ou até mesmo celulares. Dessa forma, é fundamental a reutilização em diferentes níveis durante o projeto como um todo, e assim, cria-se a necessidade para o estudo de arquitetura de software voltada para jogos.
 
-A maioria dos jogos de duas ou três dimensões são caracterizados dentro da ciência da computação como "soft real-time interactive agent-based computer simulations". São aproximações e simplificações da realidade, baseadas em interações entre agentes, os diferentes componentes dos jogos sejam personagens, veículos, pontos ou outros. Isso faz com que jogos sejam em sua maioria implementados em linguagens orientadas à objetos.
+A maioria dos jogos, sejam eles de duas ou três dimensões, são caracterizados dentro da ciência da computação como "soft real-time interactive agent-based computer simulations". Ou seja, são aproximações e simplificações da realidade, baseadas em interações entre agentes, que são os diferentes componentes do jogo, como: personagens, veículos, objetos, etc. Por ter essa proximidade com a realidade, isso faz com que jogos sejam em sua maioria implementados por meio de linguagens orientadas à objetos.
 
 
 # Qual é o significado de game engine?
