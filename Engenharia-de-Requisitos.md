@@ -22,7 +22,7 @@ Dentro do contexto do projeto, a elicitação de requisitos aconteceu em uma con
 
 Após a conversa entre os membros da equipe, as issues foram inicialmente identificadas e associadas a sua label correspondente, de modo que fosse capaz dividi-las entre a equipe e separá-las para que fossem devidamente implementadas.
 
-Então, para assegurar-se da corretude dos requisitos inicialmente levantados, procurou-se apoio bibliográfico no que diz respeito a arquitetura de game engines, com apoio no livro "Game Engine Architecture" do autor Jason Gregory. Assim, foram verificados os requisitos e reformulados e inseridos novos quando necessários.
+Então, para assegurar-se da corretude dos requisitos inicialmente levantados, procurou-se apoio bibliográfico no que diz respeito a arquitetura de game engines, com apoio no livro "Game Engine Architecture" do autor Jason Gregory e também na bibliografia da disciplina de Arquitetura e Desenho de Software. Assim, foram verificados os requisitos e reformulados e inseridos novos quando necessários.
 
 # Labels
 
