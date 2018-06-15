@@ -44,5 +44,5 @@ MoSCoW é uma técnica de priorização de requisitos muito conhecida na qual se
 
 ### Referências
 
-[Elicitação e Análise de Requisitos](http://www.univasf.edu.br/~ricardo.aramos/disciplinas/ESI2009_2/Aula10.pdf)  
-[Elicitação de requisitos e suas técnicas](https://imasters.com.br/artigo/18032/gerencia-de-projetos/elicitacao-de-requisitos-e-suas-tecnicas/?trace=1519021197&source=single)
+- [Elicitação e Análise de Requisitos](http://www.univasf.edu.br/~ricardo.aramos/disciplinas/ESI2009_2/Aula10.pdf)  
+- [Elicitação de requisitos e suas técnicas](https://imasters.com.br/artigo/18032/gerencia-de-projetos/elicitacao-de-requisitos-e-suas-tecnicas/?trace=1519021197&source=single)
