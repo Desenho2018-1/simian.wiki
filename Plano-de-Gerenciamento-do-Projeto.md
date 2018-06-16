@@ -2,7 +2,7 @@
 | ----- | ----- |
 | Fabíola Fleury| 05/06 |
 | Álax Alves| 05/06 |
-
+|Josué Nascimento|16/06|
 # Introdução
 
 O seguinte documento tem como objetivo, em termos simples, mostrar todo o processo seguido pelo time para o gerenciamento do projeto. Isso irá incluir o ciclo de vida do projeto, requisitos, estratégias de gerência e de maneira geral os rituais adotados para monitoramento e controle do projeto.
@@ -18,6 +18,7 @@ O ciclo de vida a ser utilizado será adaptativo por meio de iterações, utiliz
 ## Kanban
 
 O kanban documenta o fluxo de trabalho de forma transparente, tendo colunas nomeadas "Backlog" "In progress" "Done" que mapeam o estado de "fichas", representadas neste projeto por issues. Ele fica disponível para todos os integrantes do projeto e cada um é responsável por atualizar o estado da issue que está trabalhando.
+A visualização das fichas se encontram no zenhub, onde em cada issue é possível deve-se anexar as labels referentes ao que a issue representa. 
 
 Escolheu-se o uso do kanban pela sua versatilidade e adaptabilidade como o ciclo de vida deste projeto é curto, ele permite o gerenciamento do projeto sem comprometimento da qualidade e das entregas planejadas. Além disso, a equipe já trabalhou em outro projeto da disciplina e já atingiu um nível de integração e comunicação desejável para conseguir utilizar de forma madura o kanban.
 
