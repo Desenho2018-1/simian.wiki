@@ -79,6 +79,20 @@ s.get_height()
 238
 ```
 
+### TextObject
+
+A Classe **TextObject** é responsável por escrever textos em suas cenas, em seu construtor deve se passar o texto, o tamanho e a font que deseja utilizar, a fonte deve estar disponível na maquina que estiver usando, os métodos desta classe devem ser chamados dentro do método draw de sua cena.
+
+```python
+
+def draw():
+    textObject = TextObject('teste',18,'Arial')
+    textObject.draw_text(soft_edges=True,BLACK)
+
+```
+
+
+
 ##### Atualizar a posição da imagem
 
 Por fim, a classe também fornece um método que facilita a atualização da posição da imagem no canvas. O método ```draw(graphics, x, y)``` recebe um objeto _Graphics_, e a nova posição.
