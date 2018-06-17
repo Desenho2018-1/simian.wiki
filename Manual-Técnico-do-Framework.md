@@ -92,7 +92,19 @@ def draw():
 ```
 
 No método draw_text ```soft_edges=True```, as bordas de seu textos serão apresentadas suavemente, se for false será mais ríspido e a cor será **preta.**
-O simian também oferece um métodos para edição do texto para sublinhar, deixar em negrito ou itálico 
+O simian também oferece um métodos para edição do texto para sublinhar, deixar em negrito ou itálico.
+
+
+O codigo a seguir cria um texto com o conteúdo de teste, em negrito, itálico e sublinhado em sua tela.
+```python
+
+def draw():
+    text_object = TextObject('teste',18,'Arial')
+    text_object.draw_text(soft_edges=True,color=BLACK)
+    text_object.is_bold(True)
+    text_object.italic(True)
+    text_object_underline(True)
+```
 
 
 
