@@ -76,6 +76,26 @@ A API da classe SceneManager oferece as seguintes funcionalidades:
 
 ##### Adição e remoção de cenas na lista de execução
 
+O SceneManager possibilita a adição de objetos do tipo BaseScene na lista de execução corrente, na última posição. **A cena só será adicionada caso seja uma subclasse de BaseScene. Caso contrário, haverá um erro na interpretação do código.**
+
+```python
+from simian.scene.scene_manager import SceneManager
+
+from my_game import MyScene
+
+sm = SceneManager()
+s = MyScene('scene')
+
+```
+
+Também é possível remover uma cena da lista, passando para o método o nome da cena adicionada. Esse método retorna uma exceção caso a cena passada não exista.
+
+```python
+sm.add(s)
+
+sm.remove('scene')
+```
+
 ##### Carregamento da próxima cena
 
 ##### Carregamento de uma cena qualquer
