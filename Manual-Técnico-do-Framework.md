@@ -68,6 +68,22 @@ s.get_height()
 Por fim, a classe também fornece um método que facilita a atualização da posição da imagem no canvas. O método ```draw(graphics, x, y)``` recebe um objeto _Graphics_, e a nova posição.
 
 
+### Classe SceneManager
+
+A classe SceneManager do Simian é a classe responsável por gerenciar as cenas de um jogo, controlando sua ordem de execução, remoção e carregamento. Esta classe **não deve ser extendida**. A instanciação de um objeto SceneManager, é suficiente para realizar o gerenciamento.
+
+A API da classe SceneManager oferece as seguintes funcionalidades:
+
+##### Adição e remoção de cenas na lista de execução
+
+##### Carregamento da próxima cena
+
+##### Carregamento de uma cena qualquer
+
+##### Verificar se uma cena existe
+
+##### Buscar uma cena específica
+
 ## PyPi
 
 O Simian encontra-se disponível em: https://pypi.org/project/simian-engine/
