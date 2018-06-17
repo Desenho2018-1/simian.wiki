@@ -87,9 +87,12 @@ A Classe **TextObject** é responsável por escrever textos em suas cenas, em se
 
 def draw():
     textObject = TextObject('teste',18,'Arial')
-    textObject.draw_text(soft_edges=True,BLACK)
+    textObject.draw_text(soft_edges=True,color=BLACK)
 
 ```
+
+No método draw_text ```soft_edges=True```, as bordas de seu textos serão apresentadas suavemente, se for false será mais ríspido e a cor será **preta.**
+O simian também oferece um métodos para edição do texto para sublinhar, deixar em negrito ou itálico 
 
 
 
