@@ -19,6 +19,11 @@ Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair
 ## Como utilizar
 
 Neste framework, a maioria das classes são frozen spots e devem ser usadas por meio de composições e associações. Porém, outras classes, que são hot spots, devem ser usadas por meio de herança.
+### Classe Scene
+
+A classe **BaseScene** é a abstração oferecida pelo simian para a criação de cenas no jogo essa classe deve ser herdada em todas as classes que forem responsáveis por serem cenas em sua aplicação. Ela dispõe de um templete com 4 métodos <b>todos</b> esses devem ser sobrescritos nas classes filhas de BaseScene, caso tente utilizar algum método sem sobrescrever eles irão lançar uma exception **NotOverriddenMethod**
+
+
 
 ### Classe Sprite
 
