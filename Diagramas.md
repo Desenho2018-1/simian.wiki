@@ -15,6 +15,7 @@
 | Roger Lenke | 06/06 |
 | Matheus Joranhezon | 08/06 |
 | Álax Alves | 13/06 |
+| Roger Lenke | 17/06 |
 
 ## 1. Introdução
 
@@ -49,6 +50,10 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Sound|Classe que representa um som em si.|
 
 ### 2.3 Diagrama
+
+Versão 8
+[[/img/FrameworkClassDiagram8.png]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram8.png)
 
 Versão 7
 [[/img/FrameworkClassDiagram7.png]]
