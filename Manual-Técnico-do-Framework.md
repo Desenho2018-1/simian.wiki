@@ -4,7 +4,7 @@
 | Fabíola Fleury | 08/06 |
 | Matheus Joranhezon | 13/06 |
 | Roger Lenke| 17/06 |
-
+|Josué Nascimento|17/06|
 ## Simian
 
 Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair sua utilização, acelerando o desenvolvimento de jogos com python sem exigir grandes conhecimentos e entendimento do funcionamento interno de uma Game Engine, mantendo o foco do desenvolvedor no jogo e nas suas regras.
