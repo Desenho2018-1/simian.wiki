@@ -119,6 +119,30 @@ sm.load_next_scene()
 
 ##### Carregamento de uma cena qualquer
 
+A SceneManager também pode realizar o carregamento de uma cena qualquer **já adicionada**, "pulando" a lista de cenas. Para tal feito, basta chamar o método ```load_scene()```, passando como parâmetro o nome da cena a ser carregada. Caso a cena não exista na lista, ela não será carregada.
+
+O método de carregamento e de desalocação da cena corrente é idêntico ao do método ```load_next_scene()```. Efetivamente, o método ```load_next_scene()``` utiliza o método ```load_scene()``` para carregar a cena próxima cena.
+
+```python
+
+```from simian.scene.scene_manager import SceneManager
+
+from my_game import MyScene
+
+sm = SceneManager()
+
+s = MyScene('scene')
+s1 = MyScene('scene1')
+s2 = MyScene('scene2')
+
+sm.add_scene(s)
+sm.add_scene(s1)
+sm.add_scene(s2)
+
+sm.load_scene('scene2')
+
+```
+
 ##### Verificar se uma cena existe
 
 ##### Buscar uma cena específica
