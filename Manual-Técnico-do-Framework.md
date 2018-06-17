@@ -3,7 +3,7 @@
 | Álax Alves| 07/06 |
 | Fabíola Fleury | 08/06 |
 | Matheus Joranhezon | 13/06 |
-| Roger Lenke| | 17/06 |
+| Roger Lenke| 17/06 |
 
 ## Simian
 
