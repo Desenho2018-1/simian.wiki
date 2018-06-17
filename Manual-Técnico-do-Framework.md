@@ -3,6 +3,7 @@
 | Álax Alves| 07/06 |
 | Fabíola Fleury | 08/06 |
 | Matheus Joranhezon | 13/06 |
+| Roger Lenke| | 17/06 |
 
 ## Simian
 
@@ -18,6 +19,54 @@ Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair
 ## Como utilizar
 
 Neste framework, a maioria das classes são frozen spots e devem ser usadas por meio de composições e associações. Porém, outras classes, que são hot spots, devem ser usadas por meio de herança.
+
+### Classe Sprite
+
+A classe **Sprite** é a abstração oferecida pelo simian para o controle de imagens dentro do jogo. Ela **não deve ser herdada*, de maneira que a simples criação de um objeto Sprite é suficiente para representar uma imagem (ou frame) na engine.
+
+O construtor da classe recebe como parâmetro o nome do arquivo que contém a imagem a ser representada. Como a classe foi montada a partir da biblioteca [pygame], ela oferece suporte aos mesmos formatos. O arquivo **deve estar localizado na pasta para imagens indicada pelo arquivo de configuração, caso contrário, a execução do jogo não será possível**. A configuração deste arquivo é explicada mais adiante.
+
+```python
+
+from simian.sprite.sprite import Sprite
+
+s = Sprite('image.png')
+```
+
+A API da classe Sprite oferece as seguintes operações:
+
+##### Acessores
+
+A classe Sprite oferece acessores padrão para as dimensões da imagem, ```get_width()``` e ```get_height()```. Além disso, também é possível obter a posição atual da imagem no canvas com os métodos ```get_x()``` e ```get_y()```.
+
+##### Redimensionamento
+
+É possível redimensionar uma imagem utilizando o método ```rezise```. Este método recebe como parâmetro um novo comprimento e uma nova altura. Caso o redimensionamento não seja proporcional ao anterior, é possível que ocorra uma distorção na imagem.
+
+```python
+from simian.sprite.sprite import Sprite
+
+s = Sprite('image.png')
+
+s.get_width()
+171
+
+s.get_height()
+119
+
+s.resize(342,238)
+
+s.get_width()
+342
+
+s.get_height()
+238
+```
+
+##### Atualizar a posição da imagem
+
+Por fim, a classe também fornece um método que facilita a atualização da posição da imagem no canvas. O método ```draw(graphics, x, y)``` recebe um objeto _Graphics_, e a nova posição.
+
 
 ## PyPi
 
