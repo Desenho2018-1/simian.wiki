@@ -98,6 +98,25 @@ sm.remove('scene')
 
 ##### Carregamento da próxima cena
 
+A classe SceneManager também controla o carregamento das cenas na lista de cenas. Ao executar o método ```load_next_scene()``` **a cena que está sendo executada no momento será desalocada utilizando o método ```unload``` implementado pela classe que herda de BaseScene, enquanto a próxima cena será iniciada e terá seu conteúdo carregado utilizando o método ```load()```, também implementado pela classe filha.**
+
+```python
+from simian.scene.scene_manager import SceneManager
+
+from my_game import MyScene
+
+sm = SceneManager()
+s = MyScene('scene')
+s1 = MyScene('scene1')
+
+sm.add_scene(s)
+sm.add_scene(s1)
+
+sm.load_next_scene()
+
+```
+
+
 ##### Carregamento de uma cena qualquer
 
 ##### Verificar se uma cena existe
