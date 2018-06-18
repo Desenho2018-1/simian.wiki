@@ -8,6 +8,7 @@
 | Pablo Diego | 17/06 |
 | Matheus Joranhezon | 17/06 |
 | Hugo Carvalho | 17/06 |
+| Roger Lenke | 18/06 |
 
 ## Simian
 
