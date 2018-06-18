@@ -212,7 +212,7 @@ O método de carregamento e de desalocação da cena corrente é idêntico ao do
 
 ```python
 
-```from simian.scene.scene_manager import SceneManager
+from simian.scene.scene_manager import SceneManager
 
 from my_game import MyScene
 
@@ -232,8 +232,21 @@ sm.load_scene('scene2')
 
 ##### Verificar se uma cena existe
 
-##### Buscar uma cena específica
+É possível verificar se uma cena existe com o método ```is_scene_on_list()```, passando o nome da cena a ser encontrada como parâmetro. O método retorna **falso** caso não exista a cena passada.
 
+```python
+
+from simian.scene.scene_manager import SceneManager
+
+from my_game import MyScene
+
+sm = SceneManager()
+
+s = MyScene('scene')
+
+sm.is_scene_on_list('scene')
+
+```
 
 ### Text
 
