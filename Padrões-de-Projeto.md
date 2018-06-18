@@ -6,6 +6,7 @@
 |Roger Lenke|17/06|
 |Roger Lenke|18/06|
 |Pablo Diego|18/06|
+|Rodrigo Oliveira|18/06|
 
 ## Introdução
 
