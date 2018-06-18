@@ -15,8 +15,12 @@
 | Roger Lenke | 06/06 |
 | Matheus Joranhezon | 08/06 |
 | Álax Alves | 13/06 |
+| Pablo Diego | 17/06 |
 | Roger Lenke | 17/06 |
-|Josué Nascimento|17/06|
+| Pablo Diego | 17/06 |
+| Josué Nascimento | 17/06 |
+| Pablo Diego | 17/06 |
+
 ## 1. Introdução
 
 O diagrama de classes é o diagrama principal utilizado para representar e documentar a estrutura do _Simian_ Framework. Ele identifica os _Hot Spots_ e também os _Frozen Spots_, mostrando os pontos de reutilização que podem ser utilizados pelo desenvolvedor.
@@ -50,6 +54,14 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Sound|Classe que representa um som em si.|
 
 ### 2.3 Diagrama
+
+Versão 12
+[[/img/FrameworkClassDiagram12.png]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram12.png)
+
+Versão 11
+[[/img/FrameworkClassDiagram11.png]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram11.png)
 
 Versão 10
 [[/img/FrameworkClassDiagram10.png]]
