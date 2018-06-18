@@ -48,7 +48,6 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |GameEngine|A classe principal da Engine, que será utilizada pelo desenvolvedor pra incluir suas cenas personalizadas.|
 |WindowManager|Classe utilizada para definir e adquirir o _canvas_ do jogo.|
 |SceneManager|Classe utilizada pela Engine para controlar as cenas adicionadas pelo desenvolvedor, a sua ordem de execução, a exclusão de seus objetos, entre outras atividades de gerenciamento.|
-|AnimationManager|Classe utilizada para gerenciar a execução de animações, sua velocidade, se são repetíveis, etc. A classe não é extendível, mas pode ser adicionada a qualquer GameObject, mesmo um GameObject específico para o jogo.|
 |Sprite|A classe que representa a animação em si, possuindo o caminho da imagem da animação, o tamanho de cada quadro, entre outros atributos.|
 |SoundManager|Classe utilizada para gerenciar a execução de sons e músicas de um GameObject. A classe não é extendível, mas pode ser adicionada a qualquer GameObject, mesmo um GameObject específico para o jogo.|
 |Sound|Classe que representa um som em si.|
