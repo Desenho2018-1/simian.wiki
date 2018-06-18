@@ -22,7 +22,7 @@
 | Pablo Diego | 17/06 |
 | Hugo Carvalho | 17/06 |
 | Pablo Diego | 17/06 |
-
+| Pablo Diego | 18/06 |
 ## 1. Introdução
 
 O diagrama de classes é o diagrama principal utilizado para representar e documentar a estrutura do _Simian_ Framework. Ele identifica os _Hot Spots_ e também os _Frozen Spots_, mostrando os pontos de reutilização que podem ser utilizados pelo desenvolvedor.
