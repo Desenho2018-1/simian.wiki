@@ -48,9 +48,7 @@ def load(self):
 def unload(self):
 ```
 Estes devem ser sobrescritos pois definem as ações da cena que serão chamadas pela engine na ordem: Load, Update, Draw, Update, Draw ... Update, Draw, Unload.
-Esta sequência pode ser vista melhor no diagrama
-[[/img/SequenceDiagram1.png | height=100px; width=100px]]  
-[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/SequenceDiagram1.png)
+Este fluxo pode ser visto melhor no [diagrama](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/SequenceDiagram1.png)
 
 #### Draw
  O método draw da scene será o responsável por desenhar os objetos na cena e recebe como parâmetro um objeto de gráficos para se desenhar na tela. Neste método então é sugerida a utilização desta forma:
