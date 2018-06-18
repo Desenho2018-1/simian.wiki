@@ -102,3 +102,11 @@ Versão 2
 Versão 1
 [[/img/FrameworkClassDiagram.png]]
 [Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram.png)
+
+## 3. Diagrama de Sequência
+### Game Engine 
+O funcionamento da engine pode ser visualizado de forma top-down, onde a engine define e executa a ordem dos passos para a cena atual, que deve repassar a atualização para seus objetos.  
+O fluxo básico genérico da aplicação segue a forma:   
+[[/img/SequenceDiagram1.png]]  
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/SequenceDiagram1.png)
+ 
