@@ -4,6 +4,8 @@
 | Álax Alves | 11/06 |
 | Matheus Joranhezon | 13/06 |
 |Josué Nascimento| 17/06|
+|Roger Lenke | 17/06 |
+
 # Introdução
 
 No início da sua produção, jogos digitais possuíam códigos muitos específicos, tanto em relação ao jogo em si, quanto ao _hardware_ que ele era especificamente fabricado para rodar. Atualmente, o mercado de jogos possui rendimentos anuais que giram em torno de bilhões de dólares. Graças ao avanço do mercado, os jogos atuais muitas vezes são desenvolvidos para diversas plataformas diferentes, sejam elas: computadores, vídeo games ou até mesmo celulares. Dessa forma, é fundamental a reutilização em diferentes níveis durante o projeto como um todo, e assim, cria-se a necessidade para o estudo de arquitetura de software voltada para jogos.
@@ -68,6 +70,20 @@ A _game engine_ simian é um _framework_ em python que utiliza a biblioteca pyga
 
 ### Aplicações de jogos
 Desenvolvedores de jogos podem utilizar a estruturação e as classes providas pela _game engine_ simian para criação de seus jogos, definido aspectos particulares como seus game assets, arte do jogo e regras.
+
+# Padrões de Projeto 
+
+Dentro de um projeto, é necessária a criação de uma solução específica para o problema, mas também genérica o suficiente para abarcar problemas e requisitos futuros. Os padrões de projeto GoF (Gang of Four) nomeiam, explicam e avaliam aspectos de projetos importantes e recorrentes em sistemas orientados à objeto.
+
+Este documento trata os padrões do grupo GoF que são implementados na engine _Simian_ Cada um está listado e possui sua especificação a seguir.
+
+##### Template Method
+
+##### Prototype
+
+##### Singleton
+
+##### Object Pool
 
 * Gregory, Jason. Game engine architecture. AK Peters/CRC Press, 2014.
 * Serrano, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.
