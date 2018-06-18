@@ -1,8 +1,10 @@
 | Autor | Data |   
 | ----- | ----- |
-| Fabíola Fleury| 05/06 |
-| Álax Alves| 05/06 |
-|Josué Nascimento|16/06|
+| Fabíola Fleury | 05/06 |
+| Álax Alves | 05/06 |
+| Josué Nascimento |16/06|
+| Matheus Joranhezon |18/06|
+
 # Introdução
 
 O seguinte documento tem como objetivo, em termos simples, mostrar todo o processo seguido pelo time para o gerenciamento do projeto. Isso irá incluir o ciclo de vida do projeto, requisitos, estratégias de gerência e de maneira geral os rituais adotados para monitoramento e controle do projeto.
@@ -21,6 +23,10 @@ O kanban documenta o fluxo de trabalho de forma transparente, tendo colunas nome
 A visualização das fichas se encontram no zenhub, onde em cada issue é possível deve-se anexar as labels referentes ao que a issue representa. 
 
 Escolheu-se o uso do kanban pela sua versatilidade e adaptabilidade como o ciclo de vida deste projeto é curto, ele permite o gerenciamento do projeto sem comprometimento da qualidade e das entregas planejadas. Além disso, a equipe já trabalhou em outro projeto da disciplina e já atingiu um nível de integração e comunicação desejável para conseguir utilizar de forma madura o kanban.
+
+## Definições de Entrega da História
+
+Para manter um certo nível de qualidade para o código e a organização do projeto como um todo, definiu-se os seguintes critérios para avaliação de um pull request: diagrama de classe, seguir o template de pull request, ser aprovado por um revisor e passar na build do pep 8. Em relação ao diagrama de classe, foi definido isso para que se mantenha uma atualização constante do ponto em que o desenvolvimento se encontra, além de ser uma maneira de fazer com que todos os membros do grupo estejam de acordo com todas as áreas do projeto.
 
 # Linhas de base
 
