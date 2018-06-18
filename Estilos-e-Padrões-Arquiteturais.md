@@ -3,6 +3,7 @@
 | Fabíola Fleury| 10/06 |
 | Álax Alves | 11/06 |
 | Matheus Joranhezon | 13/06 |
+|Josué Nascimento| 17/06|
 
 # Introdução
 
@@ -68,24 +69,6 @@ A _game engine_ simian é um _framework_ em python que utiliza a biblioteca pyga
 
 ### Aplicações de jogos
 Desenvolvedores de jogos podem utilizar a estruturação e as classes providas pela _game engine_ simian para criação de seus jogos, definido aspectos particulares como seus game assets, arte do jogo e regras.
-
-## Orientado a Serviços
- 
-# Outros Estilos Arquiteturais estudados
-
-## Stand-Alone
-
-## Cliente-servidor
-
-## P2P
-
-## Objetos distribuídos
-
-## Filtros e dutos
-
-## Repositório
-
-# Referências
 
 * Gregory, Jason. Game engine architecture. AK Peters/CRC Press, 2014.
 * Serrano, Milene, Arquitetura e Desenho de Software, Aulas 22-24. Slides.

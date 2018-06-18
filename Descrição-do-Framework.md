@@ -10,10 +10,11 @@
 | Álax Alves | 09/06 |
 | Hugo Carvalho | 10/06 |
 | Matheus Joranhezon | 13/06 |
+| Pablo Diego | 17/06 |
 
-## 1. SimianFramework
+## 1. Simian Framework
 
-O _Simian_ é um framework pensado para fornecer uma game engine utilizando a biblioteca  [pygame](https://www.pygame.org/news), criada para aplicações multimídia.
+O _Simian_ é um framework pensado para fornecer uma game engine para jogos 2D utilizando a biblioteca  [pygame](https://www.pygame.org/news), criada para aplicações multimídia.
 
 Este framework é construído utilizando a linguagem de programação Python. A distribuição, por sua vez, é dada por meio de um Python Index Package (PIP).
 
@@ -69,8 +70,7 @@ Deve ser possível ao desenvolvedor efeitos sonoros em seus game objects, podend
 
 #### Física
 
-O _simian_ deve oferecer uma estrutura que facilite o cálculo da física dos jogos, realizando este cálculo separadamente a 
-atualização dos game objects a cada frame.
+O _simian_ deve oferecer uma estrutura que facilite o cálculo da física dos jogos, realizando este cálculo separadamente a atualização dos game objects a cada frame.
 
 #### Periféricos
 

@@ -16,7 +16,7 @@
 | Matheus Joranhezon | 08/06 |
 | Álax Alves | 13/06 |
 | Roger Lenke | 17/06 |
-
+|Josué Nascimento|17/06|
 ## 1. Introdução
 
 O diagrama de classes é o diagrama principal utilizado para representar e documentar a estrutura do _Simian_ Framework. Ele identifica os _Hot Spots_ e também os _Frozen Spots_, mostrando os pontos de reutilização que podem ser utilizados pelo desenvolvedor.
@@ -33,7 +33,7 @@ Os hot spots podem ser identificados no diagrama pelas classes verdes.
 |GameObject|Um GameObject é a estrutura fundamental da engine, que representa qualquer entidade que precise ser desenhada e/ou atualizada. O GameObject é implementado como um Hotspot, de maneira que o desenvolvedor consiga produzir os elementos do jogo de acordo com o contexto|
 |BaseScene| Uma Scene é a estrutura que controla vários GameObjects num contexto específico. Toda tela de um jogo é uma Scene. A classe BaseScene serve de estrutura base para que o desenvolvedor crie suas próprias telas.|
 
-### 2.2 _Frozen Spots_ 
+### 2.2 _Frozen Spots_
 
 Frozen Spots definem a arquitetura básica do framework, são aspectos dos quais não poderão ser mudados em cada instância do do framework. Esses pontos também são chamamos de core do framework. Os Frozen Spots definem uma arquitetura geral, definindo o comportamento dos componentes básicos bem como os relacionamentos entre eles. Estes permanecem físicos no framework.
 
@@ -50,6 +50,10 @@ Os frozen spots podem ser identificados no diagrama pelas classes vermelhas.
 |Sound|Classe que representa um som em si.|
 
 ### 2.3 Diagrama
+
+Versão 10
+[[/img/FrameworkClassDiagram10.png]]
+[Ampliar imagem](https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/FrameworkClassDiagram10.png)
 
 Versão 9
 [[/img/FrameworkClassDiagram9.png]]
