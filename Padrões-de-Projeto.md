@@ -20,69 +20,7 @@ O Template Method é um padrão comportamental que define um padrão de comunica
 
 No Simian, a classe GameObject e a classe BaseScene utilizam o padrão TemplateMethod. Como a engine irá executar o código definido pelo desenvolvedor, é necessário definir os passos padrão de execução, de maneira a permitir que o desenvolvedor defina o comportamento particular de cada passo. Esses passo padrão são definidos pelos métodos ```draw()```, ```update()```, ```load()```, ```unload()```. Cada um desses métodos será executado numa ordem específica pela engine.
 
-```python
-class BaseScene:
-    """
-    The base representation of a simian
-    scene. A scene manage the load, update,
-    draw and unload of all game objects.
-    """
-    def __init__(self, name='Default Scene', id=0):
-        self.name = name
-        self.id = id
-        self.state = State['CREATED']
-
-    def draw(self, graphics):
-        raise NotOverriddenMethod('draw')
-
-    def update(self, time_elapsed):
-        raise NotOverriddenMethod('update')
-
-    def load(self):
-        raise NotOverriddenMethod('load')
-
-    def unload(self):
-        raise NotOverriddenMethod('unload')
-```
-```python
-class GameObject:
-    """
-    The base GameObject of Simian Engine. A game object has
-    a position that defines his cordinates (x, y) in a 2D space
-    and also has a draw and a update method.
-    """
-    __slots__ = ['_position']
-
-    def __init__(self, x=None, y=None):
-        self._position = Vec2(x, y)
-
-    @property
-    def position(self):
-        return self._position
-
-    @position.setter
-    def position(self, new_pos):
-        self._position = new_pos
-
-    def update(self):
-        """
-        This method is called every frame of the game loop.
-        All the logic that changes something in a game object goes here.
-        E.g. a square that change his color every 5 seconds, your code
-        could be something like
-            >>> def update(self):
-                    if its_time:
-                        self.color = next_color(self.color)
-        """
-        pass
-
-    def draw(self, renderable_object):
-        """
-        This method is called every frame of the game loop.
-        Draw the renderable object in the position of this game object.
-        """
-        pass
-```
+[[/img/TemplateMethodDiagram.png]]
 
 ## Prototype
 
