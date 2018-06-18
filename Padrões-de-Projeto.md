@@ -20,6 +20,10 @@ Este documento trata os padrões do grupo GoF que são implementados no framewor
 ### Estrutura genérica do padrão
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/prototype.png]]
 
+### Implementação no Simian
+
+No simian, o prototype é implementado na classe GameObject. Em um jogo, muitas vezes é necessário se ter um objeto extremamente similar e criar um novo é muito custoso, já que podem ser necessários acesso a novas testuras Ao se utilizar o método ```clone()```, é retornada uma cópia do objeto corrente, sem a necessidade de se passar parâmetro por parâmetro.
+
 ## Singleton
 
 O Singleton é um padrão criacional utilizado pra controlar a instanciação de classes. Esse padrão é usado pra garantir que apenas um objeto de uma classe específica seja criado, e impede que existam novas criações. Caso uma nova referência seja criada, a instância única será retornada.
