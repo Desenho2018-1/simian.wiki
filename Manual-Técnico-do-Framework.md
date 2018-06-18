@@ -4,7 +4,9 @@
 | Fabíola Fleury | 08/06 |
 | Matheus Joranhezon | 13/06 |
 | Roger Lenke| 17/06 |
-|Josué Nascimento|17/06|
+| Josué Nascimento | 17/06 |
+| Pablo Diego | 17/06 |
+
 ## Simian
 
 Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair sua utilização, acelerando o desenvolvimento de jogos com python sem exigir grandes conhecimentos e entendimento do funcionamento interno de uma Game Engine, mantendo o foco do desenvolvedor no jogo e nas suas regras.
@@ -13,28 +15,95 @@ Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair
 
 1. Instale a aplicação:
 `pip install simian-engine`
+Ou através do download do repositório e a execuçãção de:
+`python3.6 setup.py develop`
 
-2. EXISTE ALGUM PASSO A MAIS NECESSARIO?
-
+2. Crie um projeto
+`simian startproject`
+Forneça o nome do jogo e tamanho da tela para o comando, valores padrão já estão definidos pelo framework também.  
+Serão criados todos os arquivos básicos para um jogo, sua estrutura e um jogo exemplo para iniciar o desenvolvimento.
+ 
 ## Como utilizar
 
 Neste framework, a maioria das classes são frozen spots e devem ser usadas por meio de composições e associações. Porém, outras classes, que são hot spots, devem ser usadas por meio de herança.
+
 ### Classe Scene
 
-A classe **BaseScene** é a abstração oferecida pelo simian para a criação de cenas no jogo essa classe deve ser herdada em todas as classes que forem responsáveis por serem cenas em sua aplicação. Ela dispõe de um templete com 4 métodos <b>todos</b> esses devem ser sobrescritos nas classes filhas de BaseScene, caso tente utilizar algum método sem sobrescrever eles irão lançar uma exception **NotOverriddenMethod**.
+A classe **BaseScene** é a abstração oferecida pelo simian para a criação de cenas no jogo essa classe deve ser herdada em todas as classes que forem responsáveis por serem cenas em sua aplicação. Ela dispõe de um template com 4 métodos <b>todos</b> esses devem ser sobrescritos nas classes filhas de BaseScene para definir os comportamentos da cena, caso tente utilizar algum método sem sobrescrever eles irão lançar uma exception **NotOverriddenMethod**.
 
 Os 4 metodos que devem ser sobrescritos são apresentados a seguir
 
 ```python
 
 def draw(self, graphics):
- 
+
 def update(self, time_elapsed):
 
 def load(self):
 
 def unload(self):
 ```
+Estes devem ser sobrescritos pois definem as ações da cena que serão chamadas pela engine na ordem: Load, Update, Draw, Update, Draw ... Update, Draw, Unload.
+
+#### Draw
+ O método draw da scene será o responsável por desenhar os objetos na cena e recebe como parâmetro um objeto de gráficos para se desenhar na tela. Neste método então é sugerida a utilização desta forma:
+```python
+def draw(self, graphics):
+    for game_object in self.game_objects:
+        game_object.draw(graphics)
+```
+Este código realiza a chamada do desenho de todos os objetos pertencentes a cena.
+Além deste tipo de chamada aos objetos, é recomendado também utilizar este método para desenhar na tela informações referentes a própria cena como por exemplo, mensagens de vitória ou derrota na fase.
+
+```python
+def draw(self, graphics):
+    for game_object in self.game_objects:
+        game_object.draw(graphics)
+    if self.player1_won:
+        self.win_text.draw((400,250))
+```
+
+#### Update
+O método update da scene é o responsável por atualizar os objetos na cena e recebe como parâmetro o tempo que se passou entre um frame do jogo e o anterior, valor que deve ser utilizado pelo objeto para movimentações. Neste método então é sugerida a utilização desta forma:
+```python
+def update(self, time_elapsed):
+    for game_object in self.game_objects:
+        game_object.update(time_elapsed)
+```
+Este código realiza a chamada do update de todos os objetos pertencentes a cena.
+Além deste tipo de chamada aos objetos, é recomendado também utilizar este método para atualizar informações referentes a própria cena como por exemplo, definir estados de vitória ou derrota na fase.
+
+```python
+def update(self, time_elapsed):
+    for game_object in self.game_objects:
+        game_object.update(time_elapsed)
+    if self.player2.is_dead:
+       self.player1_won = True
+```
+Este método será executado em loop após o load até que uma próxima cena seja definida e o state da fase receba o valor finished, desta forma:
+
+```python
+def update(self, time_elapsed):
+    for game_object in self.game_objects:
+        game_object.update(time_elapsed)
+    ...
+    if self.player2.is_dead:
+       self.player1_won = True
+       if Keyboard().is_key_pressed(Keyboard.SPACEBAR):
+          GameEngine.set_next_scene("Stage 1")
+          self.state = State.FINISHED
+```
+
+#### Load e Unload
+O método load será o primeiro método a ser chamado de uma cena, deve ser utilizado para inicializar e definir os atributos que serão utilizados em uma fase. A criação de personagens, posicionamento de inimigos, obstáculos, jogadores, objetivos, etc.  
+```python
+def load(self):
+   self.player = Player(400,200)
+   self.objective = Flag(220,550)
+   self.game_objects = [self.player, self.objective]
+```
+
+O método unload tem a função contrária ao load e irá desfazer a cena, sendo chamado após o state ser definido como FINISHED. Deverá ser utilizado para desalocar algum recurso que tenha sido utilizado na cena e não deva continuar alocado.
 
 ### Classe Sprite
 
