@@ -6,6 +6,7 @@
 | Roger Lenke| 17/06 |
 | Josué Nascimento | 17/06 |
 | Pablo Diego | 17/06 |
+| Matheus Joranhezon | 17/06 |
 
 ## Simian
 
@@ -260,7 +261,28 @@ def draw():
     text_object_underline(True)
 ```
 
+### Classe Audio
 
+A classe **Audio** é uma classe abstrata oferecida pelo simian para que se obtenha a abstração de como são usados os arquivos de aúdio pela pygame. Ela dispõe de um template com 4 métodos.Todos esses métodos são sobrescritos nas classes filhas, sendo elas Sound e Music. O simian oferece essas classes para se adequar ao contexto da pygame, que diferencia sons e músicas. A seguir, encontra-se os métodos que são similares nas classes som e música, e por isso justifica sua herança da classe audio.
+
+```python
+    def __init__(self, filename):
+        file_absolute_path = os.path.join(AUDIO_PATH, filename)
+
+        self.audio_path = file_absolute_path
+
+    @abstractmethod
+    def play(self):
+        pass
+
+    @abstractmethod
+    def stop(self):
+        pass
+
+    @abstractmethod
+    def fade_out(self, time):
+        pass
+```
 
 ## PyPi
 
