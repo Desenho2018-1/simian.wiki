@@ -284,6 +284,29 @@ A classe **Audio** é uma classe abstrata oferecida pelo simian para que se obte
         pass
 ```
 
+### Class Sound
+
+Herdando da classe Audio, a classe **Sound** possui uma sobrescrita dos 4 principais métodos que sua classe pai oferece. A grande diferenciação dessa classe para sua irmã, a classe Music, é que está lida com sons curtos, que serão usados repetidamente por um objeto do jogo. A seguir segue sua implementação:
+
+```python
+    def __init__(self, filename):
+        Audio.__init__(self, filename)
+        self.sound = pygame.mixer.Sound(self.audio_path)
+
+    def play(self):
+        try:
+            self.sound.play()
+            return True
+        except:
+            logging.info("Sound file couldn't be found")
+
+    def stop(self):
+        self.sound.stop()
+
+    def fade_out(self, time):
+        self.sound.fade_out(time)
+```
+
 ## PyPi
 
 O Simian encontra-se disponível em: https://pypi.org/project/simian-engine/
