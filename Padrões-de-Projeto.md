@@ -4,6 +4,7 @@
 |Roger Lenke|17/06|
 |Pablo Diego|17/06|
 |Roger Lenke|17/06|
+|Roger Lenke|18/06|
 
 ## Introdução
 
