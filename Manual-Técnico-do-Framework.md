@@ -284,7 +284,7 @@ A classe **Audio** é uma classe abstrata oferecida pelo simian para que se obte
         pass
 ```
 
-### Class Sound
+### Classe Sound
 
 Herdando da classe Audio, a classe **Sound** possui uma sobrescrita dos 4 principais métodos que sua classe pai oferece. A grande diferenciação dessa classe para sua irmã, a classe Music, é que está lida com sons curtos, que serão usados repetidamente por um objeto do jogo. A seguir segue sua implementação:
 
@@ -305,6 +305,30 @@ Herdando da classe Audio, a classe **Sound** possui uma sobrescrita dos 4 princi
 
     def fade_out(self, time):
         self.sound.fade_out(time)
+```
+
+### Classe Music
+
+Irmã da classe Sound e herdeira da classe Audio, a classe Music se destaca pelo fato de tocar arquivos muito maiores que a classe Sound. Além disso, tal arquivo de aúdio costuma tocar em loops infinitos, para dar ambientação ao jogo, por funcionar como música de fundo. A seguir, segue a implementação dos métodos herdados:
+
+```python
+    def __init__(self, filename):
+        Audio.__init__(self, filename)
+        print(pygame.mixer.music.load(self.audio_path))
+
+    def play(self):
+        logging.info("Play music" + self.audio_path)
+        print(pygame.mixer.music.play(PLAY_LOOPING))
+        logging.info("Looping music")
+        while pygame.mixer.music.get_busy():
+            pygame.time.Clock().tick(10)
+        return True
+
+    def stop(self):
+        pygame.mixer.music.stop()
+
+    def fade_out(self, time):
+        pygame.mixer.music.fadeout(time)
 ```
 
 ## PyPi
