@@ -88,3 +88,4 @@ O object pool é um padrão criacional que melhora a performance quando trabalha
 ### Implementação no Simian
 A classe ObjectPool permite que sejam criados GameObjects através dela, onde, se existe uma instância inativa da classe desejada ela é reaproveitada com seus novos parâmetros. Se nenhum objeto da classe desejada estiver liberado para o uso, só assim então é criado um novo objeto da classe e armazenado no pool para futuro reaproveitamento.
 Este tipo de abordagem agiliza o carregamento das imagens(Sprites) dos GameObjects do disco do computador. Desta forma o jogo faz menos acessos ao HD e diminui o tempo de carregamento das fases.
+[[/img/ObjectPool.png]]
