@@ -7,6 +7,7 @@
 | Josué Nascimento | 17/06 |
 | Pablo Diego | 17/06 |
 | Matheus Joranhezon | 17/06 |
+| Hugo Carvalho | 17/06 |
 
 ## Simian
 
@@ -234,31 +235,33 @@ sm.load_scene('scene2')
 ##### Buscar uma cena específica
 
 
-### TextObject
+### Text
 
-A Classe **TextObject** é responsável por escrever textos em suas cenas, em seu construtor deve se passar o texto, o tamanho e a font que deseja utilizar, a fonte deve estar disponível na maquina que estiver usando, os métodos desta classe devem ser chamados dentro do método draw de sua cena.
+A Classe **Text** é responsável por escrever textos em suas cenas. Em seu construtor deve se passar obrigatoriamente o conteúdo e o tamanho da fonte. Se desejar utilizar alguma fonte específica pode-se especificar passando o nome, é importante que a fonte esteja disponível na máquina que estiver usando, sendo que este argumento é opcional. Os métodos desta classe devem ser chamados dentro do método draw de sua cena.
 
 ```python
-
-def draw():
-    textObject = TextObject('teste',18,'Arial')
-    textObject.draw_text(soft_edges=True,color=BLACK)
-
+Text(content,size,font_name)
 ```
 
-No método draw_text ```soft_edges=True```, as bordas de seu textos serão apresentadas suavemente, se for false será mais ríspido e a cor será **preta.**
-O simian também oferece um métodos para edição do texto para sublinhar, deixar em negrito ou itálico.
-
-
-O codigo a seguir cria um texto com o conteúdo de teste, em negrito, itálico e sublinhado em sua tela.
+Para que o texto seja visível na tela é necessário invocar o método draw do text. Esse método necessita da tupla para posicionar na tela, os atributos opcionais são: soft_edges(boolean) para bordas suaves e color(tupla RGB).Vejamos em um exemplo:
 ```python
 
 def draw():
-    text_object = TextObject('teste',18,'Arial')
-    text_object.draw_text(soft_edges=True,color=BLACK)
-    text_object.is_bold(True)
-    text_object.italic(True)
-    text_object_underline(True)
+    text = Text('teste',18)
+    text.draw((500,500))
+```
+
+O simian também oferece um métodos para edição do texto para sublinhar, negrito e itálico.
+
+```python
+
+def draw():
+    text = Text('teste',18)
+    text.bold(True)
+    text.italic(True)
+    text.underline(True)
+    text.draw((500,500))
+
 ```
 
 ### Classe Audio
