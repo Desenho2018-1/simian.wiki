@@ -3,7 +3,8 @@
 | Fabíola Fleury| 10/06 |
 | Álax Alves | 11/06 |
 | Matheus Joranhezon | 13/06 |
-|Josué Nascimento| 17/06|
+| Josué Nascimento| 17/06 |
+| Pablo Diego | 17/06 |
 
 # Introdução
 
@@ -48,12 +49,18 @@ Para lidar com esses eventos, existe o módulo [pygame.event](https://www.pygame
 
 ## N-camadas
 
-A organização da _game engine_ desenvolvida pode ser abstraída para camadas, cada uma provendo serviços necessários para o funcionamento da camada superior. Cada camada será explicada abaixo da imagem seguindo a ordem bottom-up.
-
+A organização da _game engine_ desenvolvida pode ser abstraída para camadas, cada uma provendo serviços necessários para o funcionamento da camada superior.  
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/LayerDiagram.png" width="200">
+  <img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/LayerDiagram.png" width="300">
 </p>
+
+Dentro do Simian temos algumas camadas que fornecem e abstraem o funcionamento da camada inferior.  
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/Desenho2018-1/simian/img/LayerDiagram2.png">
+</p>
+
+Cada camada será explicada abaixo da imagem seguindo a ordem bottom-up.
 
 ### SDL - Biblioteca Simple DirectMedia Layer
 
@@ -66,6 +73,22 @@ A pygame é uma biblioteca escrita para utilização em python das funcionalidad
 ### Game engine simian
 
 A _game engine_ simian é um _framework_ em python que utiliza a biblioteca pygame como base para estruturação de jogos 2D. Ela gerencia a parte da física do jogo, renderização de gráficos, sistemas de áudio e também define a estrutura para desenvolvimento de um jogo.
+#### Game Engine
+
+A Game Engine é a classe que coordena a sequência dos passos do jogo, e a inicialização dos componentes maior do jogo, como a janela do jogo, inicialização do teclado, mouse, atualizações da tela e calculo dos frames por segundo na tela.
+
+#### Scene Manager
+
+O scene manager é a classe responsável por gerenciar as cenas do jogo, definir qual a cena atual, realizar a troca de cenas e descarregar cenas antigas.
+
+#### Scenes
+Cada scene pode ser visualizada como uma fase de um jogo, é a responsável por armazenar a lista de objetos, suas posições iniciais, condições de vitória e derrota, colisões e demais ações que são do grupo e não de um objeto específico.
+
+#### Game Objects
+Os game objects são os atores de um jogo, todo tipo de objeto visível e invisível em um jogo será um game object. As classes que herdam de GameObject podem ter diversos componentes adicionados que o permitem ter uma imagem, sons e colisões. 
+
+#### Componentes
+Algumas classes de componente estão disponíveis para serem utilizados pelos GameObjects, como Teclado, Mouse, Som e Sprite. Ao definir uma classe filha de GameObject pode-se adicionar atributos componentes para serem utilizados e fornecer acesso a alguma funcionalidade específica do sistema.
 
 ### Aplicações de jogos
 Desenvolvedores de jogos podem utilizar a estruturação e as classes providas pela _game engine_ simian para criação de seus jogos, definido aspectos particulares como seus game assets, arte do jogo e regras.
