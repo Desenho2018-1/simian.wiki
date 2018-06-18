@@ -110,6 +110,12 @@ def load(self):
 
 O método unload tem a função contrária ao load e irá desfazer a cena, sendo chamado após o state ser definido como FINISHED. Deverá ser utilizado para desalocar algum recurso que tenha sido utilizado na cena e não deva continuar alocado.
 
+```python
+def unload(self):
+   self.player.is_active = False
+   ObjectPool().release(self.ball)
+```
+
 ### Classe Sprite
 
 A classe **Sprite** é a abstração oferecida pelo simian para o controle de imagens dentro do jogo. Ela **não deve ser herdada*, de maneira que a simples criação de um objeto Sprite é suficiente para representar uma imagem (ou frame) na engine.
@@ -292,7 +298,34 @@ def draw(self, graphics):
 
 Isso garante que a imagem seja desenhada na posição do objeto. Lembrando que a classe sprite já tem um método draw que executa estes passos apenas passando o objeto graphics, x e y do objeto.
 
+### Object Pool
+O acesso ao HD de um computador pode ser muito custoso para um jogo, de forma que o aproveitamento de GameObjects já criados e não mais ativos pode vir a ser um ganho de performance interessante.
+O ObjectPool é uma classe única que realiza a criação e entrega de GameObjects desejados.  
+Sua utilização é da forma:
+```python
+from simian.pool import ObjectPool
+from objects.ball import Ball
 
+ball_x = 100
+ball_y = 50
+
+self.ball = ObjectPool().get(Ball, ball_x, ball_y) 
+```
+
+O método **get** irá realizar a busca por um objeto ball que não esteja ativo. Caso encontre, irá atribuir os valores de x e y para este objeto e reativa-lo. Caso contrário, irá instanciar um objeto Ball passando os parâmetros informados e irá retorna-lo.  
+
+A liberação de objetos quando não mais utilizados se dá através do método release ou da atribuição do valor _False_ para o is_active do GameObject.
+```python
+from simian.pool import ObjectPool
+
+self.ball = ObjectPool().get(Ball, ball_x, ball_y) 
+ObjectPool().release(self.ball)
+# Or
+self.ball.is_active = False
+
+```
+Dessa forma o objeto se torna livre para reutilização, e na próxima chamada de "ObjectPool().get(Ball, x, y )" não será criada uma nova instância de Ball, apenas reaproveitada a anterior.  
+O método release deve sempre ser chamado no unload de uma cena para todos seus objetos, permitindo a reutilização dos mesmos em caso de recarregamento da fase ou na mudança para uma nova fase.
 ### Text
 
 A Classe **Text** é responsável por escrever textos em suas cenas. Em seu construtor deve se passar obrigatoriamente o conteúdo e o tamanho da fonte. Se desejar utilizar alguma fonte específica pode-se especificar passando o nome, é importante que a fonte esteja disponível na máquina que estiver usando, sendo que este argumento é opcional. Os métodos desta classe devem ser chamados dentro do método draw de sua cena.
