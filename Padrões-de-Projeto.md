@@ -65,3 +65,15 @@ A classe singleton é implementada seguindo o padrão básico da implementação
 [[/img/Facade.png]]
 
 No simian, a classe SceneManager é uma típica fachada, já que delega o carregamento e operações sobre as cenas para suas classes associadas, ao invés de realizar a operação de fato.
+
+## Observer
+
+É um padrão comportamental que permite definir uma comunicação entre classes, criando uma maneira de que um objeto único publique mudanças a outros objetos que o estão observando, de maneira que eles são notificados automaticamente de qualquer mudança.
+
+### Estrutura genérica do padrão
+
+![](http://www.blackwasp.co.uk/images/Observer.png)
+
+### Implementação no Simian
+
+No Simian, o observer é implementado nas classes de detecção de colisão. Os GameObjects que podem colidir são adicionados numa lista, e o método de detecção de colisão é chamado para esta lista a cada frame do jogo. Quando um objeto colide, sua colisão é resolvida e os objetos que o estão observando são notificados para lidar com a colisão conforme o novo estado do objeto.
