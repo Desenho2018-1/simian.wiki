@@ -10,8 +10,9 @@
 | Álax Alves | 09/06 |
 | Hugo Carvalho | 10/06 |
 | Matheus Joranhezon | 13/06 |
+| Pablo Diego | 17/06 |
 
-## 1. SimianFramework
+## 1. Simian Framework
 
 O _Simian_ é um framework pensado para fornecer uma game engine para jogos 2D utilizando a biblioteca  [pygame](https://www.pygame.org/news), criada para aplicações multimídia.
 
