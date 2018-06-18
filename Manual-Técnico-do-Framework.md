@@ -14,12 +14,12 @@ Esta Game Engine busca encapsular a utilização da biblioteca Pygame e abstrair
 ## Primeiros Passos
 
 1. Instale a aplicação:
-`pip install simian-engine`
+`pip install simian-engine`  
 Ou através do download do repositório e a execuçãção de:
-`python3.6 setup.py develop`
+`python3.6 setup.py develop`  
 
-2. Crie um projeto
-`simian startproject`
+2. Crie um projeto  
+`simian startproject`  
 Forneça o nome do jogo e tamanho da tela para o comando, valores padrão já estão definidos pelo framework também.  
 Serão criados todos os arquivos básicos para um jogo, sua estrutura e um jogo exemplo para iniciar o desenvolvimento.
  
