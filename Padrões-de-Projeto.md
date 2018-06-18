@@ -11,10 +11,23 @@ Este documento trata os padrões do grupo GoF que são implementados no framewor
 
 ## Template Method
 
+
+
 ## Prototype
+
+É um padrão criacional que permite a criação de novos objetos a partir de um modelo original ou chamado protótipo, que é clonado. Utilizado quando a tarefa de criação de uma instância é muito árdua ou é necessário muitos objetos com poucas diferenças entre eles na aplicação.
+
+### Estrutura genérica do padrão
+[[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/prototype.png]]
 
 ## Singleton
 
 ## Facade
+
+É um padrão que fornece uma interface unificada para um conjunto de classes de um subsistema tornando o sistema mais fácil de ser utilizado
+
+### Estrutura genérica do padrão
+
+[[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/padraoFacade.png]]
 
 ## Object Pool
