@@ -1,7 +1,7 @@
 ﻿# **Histórico de edição**
 | Autor | Data |   
 |:--:|:--:|
-|Roger Lenke|17/06/2018|
+|Roger Lenke|17/06|
 
 ## Introdução
 
