@@ -124,7 +124,7 @@ A API da classe Sprite oferece as seguintes operações:
 
 ##### Acessores
 
-A classe Sprite oferece acessores padrão para as dimensões da imagem, ```get_width()``` e ```get_height()```. Além disso, também é possível obter a posição atual da imagem no canvas com os métodos ```get_x()``` e ```get_y()```.
+A classe Sprite oferece acessores padrão para as dimensões da imagem, ```width``` e ```height```. Além disso, também é possível obter a posição atual da imagem no canvas acessando ```.x``` e ```.y```.
 
 ##### Redimensionamento
 
@@ -135,18 +135,18 @@ from simian.sprite.sprite import Sprite
 
 s = Sprite('image.png')
 
-s.get_width()
+s.width
 171
 
-s.get_height()
+s.height
 119
 
 s.resize(342,238)
 
-s.get_width()
+s.width
 342
 
-s.get_height()
+s.height
 238
 ```
 
@@ -419,6 +419,26 @@ def __init__(self):
         else:
             raise Exception('This sound is not a part of the list')
 
+```
+### Mouse
+O simian oferece módulo para utilizar os controles do mouse na construção do seu jogo. Basta realizar o import do pacote e, por se tratar de um singleton, basta instanciar apenas em um local e o mouse estará disponível. Dentro das funcionalidades existentes vale ressaltar o uso do mouse para coletar se ocorreu um evento de clique sobre um colisor. Essa funcionalidade requer um colisor e retorna um valor booleano.
+
+```python
+import simian.input.mouse_manager import Mouse
+
+collider = BoxCollider()
+mouse = Mouse()
+clicked = mouse.is_clicked_over(collider)
+```
+
+### Keyboard
+O simian oferece módulo para utilizar os controles do teclado na construção do seu jogo. Para isso basta realizar o import do pacote e, por se tratar de um singleton, basta instanciar apenas em um local e o teclado estará disponível. Para maior facilidade a classe Keyboard tem por padrão constantes com os valores para todas as teclas de um teclado(padrão americano). Também possui método para detectar quando uma tecla é pressionada. Veja no exemplo:
+
+```python
+from simian.input.keyboard_manager import Keyboard
+
+keyboard = Keyboard()
+is_pressed = keyboard.is_key_pressed(Keyboard.LEFT)
 ```
 
 ## PyPi
