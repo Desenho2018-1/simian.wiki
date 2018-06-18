@@ -5,6 +5,7 @@
 |Pablo Diego|17/06|
 |Roger Lenke|17/06|
 |Roger Lenke|18/06|
+|Pablo Diego|18/06|
 
 ## Introdução
 
@@ -77,4 +78,12 @@ No simian, a classe SceneManager é uma típica fachada, já que delega o carreg
 
 ### Implementação no Simian
 
-No Simian, o observer é implementado nas classes de detecção de colisão. Os GameObjects que podem colidir são adicionados numa lista, e o método de detecção de colisão é chamado para esta lista a cada frame do jogo. Quando um objeto colide, sua colisão é resolvida e os objetos que o estão observando são notificados para lidar com a colisão conforme o novo estado do objeto.
+No Simian, o observer é implementado nas classes de detecção de colisão. Os GameObjects que podem colidir são adicionados na lista, e o método de detecção de colisão é chamado para esta lista a cada frame do jogo. Quando um objeto colide, sua colisão é resolvida e a lista recebe a notificação que seus objetos foram atualizados, para atualizar seus objetos antigos.
+
+## Object Pool
+O object pool é um padrão criacional que melhora a performance quando trabalhando com classes que podem ser um problema na instanciação. Ao invés de construir novos objetos, os objetos se tornam reutilizáveis quando não mais ativos e são recuperados e atualizados com as novas informações desejadas.
+### Estrutura genérica do padrão
+![](http://www.blackwasp.co.uk/images/ObjectPool.png)
+### Implementação no Simian
+A classe ObjectPool permite que sejam criados GameObjects através dela, onde, se existe uma instância inativa da classe desejada ela é reaproveitada com seus novos parâmetros. Se nenhum objeto da classe desejada estiver liberado para o uso, só assim então é criado um novo objeto da classe e armazenado no pool para futuro reaproveitamento.
+Este tipo de abordagem agiliza o carregamento das imagens(Sprites) dos GameObjects do disco do computador. Desta forma o jogo faz menos acessos ao HD e diminui o tempo de carregamento das fases.
