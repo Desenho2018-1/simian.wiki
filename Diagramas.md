@@ -20,6 +20,7 @@
 | Pablo Diego | 17/06 |
 | Josué Nascimento | 17/06 |
 | Pablo Diego | 17/06 |
+| Hugo Carvalho | 17/06 |
 
 ## 1. Introdução
 
