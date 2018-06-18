@@ -133,4 +133,9 @@ class Singleton(type):
 
 [[https://raw.githubusercontent.com/wiki/Desenho2018-1/pan-pan/images/padraoFacade.png]]
 
+### Implementação no Simian 
+
+No simian, a classe engine funciona como uma típica fachada. Ela é o ponto de entrada para o uso das demais estruturas da engine, delegando as operações como o carregamento de cenas para outras classes. A classe SceneManager também é uma típica fachada, já que delega o carregamento e operações sobre as cenas para suas classes associadas, ao invés de realizar a operação de fato.
+
+
 ## Object Pool
