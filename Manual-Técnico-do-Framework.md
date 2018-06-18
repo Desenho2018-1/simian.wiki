@@ -188,21 +188,14 @@ sm.remove('scene')
 
 ##### Carregamento da próxima cena
 
-A classe SceneManager também controla o carregamento das cenas na lista de cenas. Ao executar o método ```load_next_scene()``` **a cena que está sendo executada no momento será desalocada utilizando o método ```unload``` implementado pela classe que herda de BaseScene, enquanto a próxima cena será iniciada e terá seu conteúdo carregado utilizando o método ```load()```, também implementado pela classe filha.**
+A classe SceneManager também controla o carregamento das cenas na lista de cenas. Ao executar o método ```load_next_scene()``` **a cena que está sendo executada no momento será desalocada utilizando o método ```unload``` implementado pela classe que herda de BaseScene, enquanto a próxima cena definida pelo método ```set_next_scene``` será iniciada e terá seu conteúdo carregado utilizando o método ```load()```, também implementado pela classe filha.**
 
 ```python
-from simian.scene.scene_manager import SceneManager
+from simian.engine import GameEngine
 
-from my_game import MyScene
-
-sm = SceneManager()
-s = MyScene('scene')
-s1 = MyScene('scene1')
-
-sm.add_scene(s)
-sm.add_scene(s1)
-
-sm.load_next_scene()
+game_engine = GameEngine()
+game_engine.scene_manager.set_next_scene("Fase 2")
+game_engine.scene_manager.load_next_scene()
 
 ```
 
@@ -250,6 +243,55 @@ s = MyScene('scene')
 sm.is_scene_on_list('scene')
 
 ```
+### Game Object  
+A Classe **GameObject** é qualquer tipo de objeto, som ou imagem que irá aparecer no jogo. Tem dois métodos principais: Update e Draw, que devem ser implementados para que o objeto seja utilizável em uma Cena.  
+
+#### Update
+O método update é responsável pela atualização do estado do objeto. Nele devem ser tratados todo tipo de ação do objeto, movimentação, ataque ou algum cálculo especifíco para o objeto. Este tipo de separação permite isolar a lógica de atualização, da lógica de exibição na tela.
+
+```python
+def update(self, time_elapsed):
+    self.position.x += 1
+
+```
+##### Time Elapsed
+O valor recebido no parâmetro do método update é chamado time_elapsed. Este valor é a quantidade de tempo entre o frame anterior e o atual. A utilização do mesmo permite que movimentações do personagem não sejam calculadas em velocidade/frames mas sim em velocidade/segundo.  
+No exemplo anterior a posição era definida como: self.position.x += 1;  
+Esta instrução será executada uma vez a cada frame, fazendo com que variações no framerate do jogo alterem a velocidade do personagem. Ou em um caso pior, diferentes computadores irão executar o jogo em velocidades diferentes.  
+Com a utilização do time_elapsed é possível igualar a velocidade do personagem em todos os casos, independente do framerate do computador, de forma simples, multiplicando pelo incremento.
+
+```python
+def update(self, time_elapsed):
+    self.position.x += 1 * time_elapsed
+```
+
+#### Draw
+O método draw deve ser utilizado para isolar a lógica de exibição do personagem após a execução do método update. Aqui devem ser exibidas as imagens do objeto.
+```python
+def draw(self, graphics):
+    self.sprite.draw(graphics, self.position.x, self.position.y)
+```
+##### Graphics
+O parâmetro graphics é um objeto de grupo de sprites para serem desenhadas pela engine posteriormente, adicionar sprites a este grupo, fará com que as imagens sejam exibidas na tela.  
+A classe Sprite já implementa um método draw que também utiliza o graphics, porém, pode ser necessária a utilização direta do graphics.
+Seu uso é da forma:
+
+```python
+def draw(self, graphics):
+    graphics.add(self.sprite)
+``` 
+
+A imagem será desenhada na posição do rect da sprite, assim, caso queira mover a imagem é necessário definir as posições x e y da sprite.
+
+```python
+def draw(self, graphics):
+    self.sprite.x = self.position.x
+    self.sprite.y = self.position.y
+    graphics.add(self.sprite)
+``` 
+
+Isso garante que a imagem seja desenhada na posição do objeto. Lembrando que a classe sprite já tem um método draw que executa estes passos apenas passando o objeto graphics, x e y do objeto.
+
 
 ### Text
 
@@ -257,12 +299,13 @@ A Classe **Text** é responsável por escrever textos em suas cenas. Em seu cons
 
 ```python
 Text(content,size,font_name)
+Text(content,size)
 ```
 
 Para que o texto seja visível na tela é necessário invocar o método draw do text. Esse método necessita da tupla para posicionar na tela, os atributos opcionais são: soft_edges(boolean) para bordas suaves e color(tupla RGB).Vejamos em um exemplo:
 ```python
 
-def draw():
+def draw(self, graphics):
     text = Text('teste',18)
     text.draw((500,500))
 ```
